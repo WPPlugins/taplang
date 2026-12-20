@@ -1,0 +1,2035 @@
+# Copyright (C) 2026 webthinks
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: TapLang 1.8.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-19 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: TapLang i18n tooling\n"
+"X-Domain: taplang\n"
+
+#: includes/Admin/AdminBarSwitcher.php:65 includes/Admin/PostListColumns.php:33
+msgid "All languages"
+msgstr ""
+
+#: includes/Admin/AdminBarSwitcher.php:82
+msgid "TapLang Settings"
+msgstr ""
+
+#: includes/Admin/AdminBarSwitcher.php:95
+msgid "%1$d / %2$d requests today"
+msgstr ""
+
+#: includes/Admin/AdminController.php:119
+msgid "Select a logo for this language"
+msgstr ""
+
+#: includes/Admin/AdminController.php:120
+msgid "Use this logo"
+msgstr ""
+
+#: includes/Admin/AdminController.php:136
+msgid "Processed %1$d of %2$d…"
+msgstr ""
+
+#: includes/Admin/AdminController.php:137
+msgid "Queue emptied."
+msgstr ""
+
+#: includes/Admin/AdminController.php:138
+msgid "Stopped at your request — the rest of the queue is waiting."
+msgstr ""
+
+#: includes/Admin/AdminController.php:139
+msgid "Daily API limit reached — the queue is paused. Come back tomorrow or provide a MyMemory email in the settings."
+msgstr ""
+
+#: includes/Admin/AdminController.php:140
+msgid "Nothing more can be processed right now — check the items with \"failed\" status."
+msgstr ""
+
+#: includes/Admin/AdminController.php:142
+msgid "Failed: %d."
+msgstr ""
+
+#: includes/Admin/AdminController.php:143 includes/Admin/AdminController.php:164
+msgid "Connection error. Please try again."
+msgstr ""
+
+#: includes/Admin/AdminController.php:159
+msgid "Translated %1$d of %2$d…"
+msgstr ""
+
+#: includes/Admin/AdminController.php:160
+msgid "Done. Remember to click \"Save translations\" if you still make manual edits."
+msgstr ""
+
+#: includes/Admin/AdminController.php:161
+msgid "Stopped — the translated strings have already been saved."
+msgstr ""
+
+#: includes/Admin/AdminController.php:163
+msgid "Failed: %d — check the messages next to the rows."
+msgstr ""
+
+#: includes/Admin/AdminController.php:165
+msgid "Translating…"
+msgstr ""
+
+#: includes/Admin/AdminController.php:166
+msgid "Select some strings to translate first."
+msgstr ""
+
+#: includes/Admin/AdminController.php:167
+msgid "Translation is still in progress. Are you sure you want to leave the page?"
+msgstr ""
+
+#: includes/Admin/AdminController.php:236 includes/Admin/AdminController.php:299 includes/Integrations/Elementor/ElementorEditorPanel.php:225 includes/Integrations/GutenbergIntegration.php:116
+msgid "Translating..."
+msgstr ""
+
+#: includes/Admin/AdminController.php:238 includes/Admin/AdminController.php:304
+msgid "Error. Please try again."
+msgstr ""
+
+#: includes/Admin/AdminController.php:239 includes/Integrations/GutenbergIntegration.php:113 templates/admin/menu/menu-translations.php:44 templates/admin/metabox/translations-metabox.php:49 templates/admin/taxonomy/term-translations.php:36
+msgid "Edit"
+msgstr ""
+
+#: includes/Admin/AdminController.php:240 includes/Integrations/GutenbergIntegration.php:118 templates/admin/metabox/translations-metabox.php:96
+msgid "Translate title"
+msgstr ""
+
+#: includes/Admin/AdminController.php:242 includes/Integrations/Elementor/ElementorEditorPanel.php:219 includes/Integrations/GutenbergIntegration.php:129
+msgid "Translating… %1$d of %2$d fields"
+msgstr ""
+
+#: includes/Admin/AdminController.php:244
+msgid "Translated and saved %1$d of %2$d fields. The rest remain on the changes list."
+msgstr ""
+
+#: includes/Admin/AdminController.php:246 includes/Integrations/GutenbergIntegration.php:136
+msgid "%1$d fields from the original will be translated."
+msgstr ""
+
+#: includes/Admin/AdminController.php:300 templates/admin/metabox/translations-metabox.php:42
+msgid "Translated"
+msgstr ""
+
+#: includes/Admin/AdminController.php:301 includes/Admin/PostListColumns.php:147 includes/Admin/TaxonomyListColumns.php:93
+msgid "Edit translation"
+msgstr ""
+
+#: includes/Admin/AdminController.php:302
+msgid "Translate again"
+msgstr ""
+
+#: includes/Admin/AdminController.php:303
+msgid "The existing content will be overwritten with a machine translation. Continue?"
+msgstr ""
+
+#: includes/Admin/AdminController.php:336 includes/Admin/AdminController.php:534 includes/Admin/MenuTranslationController.php:113 includes/Admin/MenuTranslationController.php:154 includes/Admin/TaxonomyTranslationController.php:66
+msgid "Invalid parameters."
+msgstr ""
+
+#: includes/Admin/AdminController.php:340 includes/Admin/AdminController.php:386 includes/Admin/AdminController.php:417 includes/Admin/AdminController.php:440 includes/Admin/AdminController.php:460
+msgid "Insufficient permissions."
+msgstr ""
+
+#: includes/Admin/AdminController.php:369
+msgid "The translation was created as a draft."
+msgstr ""
+
+#: includes/Admin/AdminController.php:48 includes/Admin/AdminController.php:49
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin/AdminController.php:538
+msgid "The post does not exist or you lack permission."
+msgstr ""
+
+#: includes/Admin/AdminController.php:57 includes/Admin/AdminController.php:58
+msgid "Bulk Translate"
+msgstr ""
+
+#: includes/Admin/AdminController.php:66 includes/Admin/AdminController.php:67
+msgid "String Translations"
+msgstr ""
+
+#: includes/Admin/AdminController.php:75
+msgid "TapLang – Setup"
+msgstr ""
+
+#: includes/Admin/BulkTranslateController.php:28
+msgid "TapLang: translate to %s"
+msgstr ""
+
+#: includes/Admin/BulkTranslateController.php:34
+msgid "TapLang: translate to all languages"
+msgstr ""
+
+#: includes/Admin/BulkTranslateController.php:97
+msgid "View progress"
+msgstr ""
+
+#: includes/Admin/BulkTranslatePage.php:71 includes/Admin/BulkTranslatePage.php:102 includes/Admin/BulkTranslatePage.php:115 includes/Admin/BulkTranslatePage.php:126 includes/Admin/BulkTranslatePage.php:137 includes/Integrations/Elementor/ElementorRetranslate.php:65
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/Admin/BulkTranslatePage.php:89
+msgid "Choose at least one language."
+msgstr ""
+
+#: includes/Admin/ChangesDiffRenderer.php:100
+msgid "No visible text difference."
+msgstr ""
+
+#: includes/Admin/ChangesDiffRenderer.php:38 includes/Integrations/Elementor/ElementorFieldProvider.php:289 includes/Integrations/Elementor/ElementorFieldProvider.php:293 includes/Integrations/Elementor/ElementorFieldProvider.php:298
+msgid "Title"
+msgstr ""
+
+#: includes/Admin/ChangesDiffRenderer.php:39 includes/Integrations/Elementor/ElementorFieldProvider.php:295
+msgid "Content"
+msgstr ""
+
+#: includes/Admin/ChangesMetaBoxController.php:26 includes/Admin/ChangesMetaBoxController.php:49
+msgid "Original not found."
+msgstr ""
+
+#: includes/Admin/IntegrationsPage.php:28
+msgid "Integrations"
+msgstr ""
+
+#: includes/Admin/IntegrationsPage.php:29
+msgid "TapLang recognizes plugins that keep content outside of standard WordPress fields and adds their fields to translation. An integration only works while its plugin is active."
+msgstr ""
+
+#: includes/Admin/IntegrationsPage.php:32
+msgid "No integrations available."
+msgstr ""
+
+#: includes/Admin/IntegrationsPage.php:42
+msgid "Integration"
+msgstr ""
+
+#: includes/Admin/IntegrationsPage.php:43
+msgid "Status"
+msgstr ""
+
+#: includes/Admin/IntegrationsPage.php:44
+msgid "Enabled"
+msgstr ""
+
+#: includes/Admin/IntegrationsPage.php:52
+msgid "Save changes"
+msgstr ""
+
+#: includes/Admin/IntegrationsPage.php:72
+msgid "Plugin detected"
+msgstr ""
+
+#: includes/Admin/IntegrationsPage.php:73
+msgid "Plugin inactive"
+msgstr ""
+
+#: includes/Admin/IntegrationsPage.php:77
+msgid "Yes"
+msgstr ""
+
+#: includes/Admin/IntegrationsPage.php:89
+msgid "Active field sources"
+msgstr ""
+
+#: includes/Admin/IntegrationsPage.php:92
+msgid "Only the title, content, and excerpt are translated."
+msgstr ""
+
+#: includes/Admin/MenuTranslationController.php:139
+msgid "Menu translation has been created."
+msgstr ""
+
+#: includes/Admin/MenuTranslationController.php:163
+msgid "This item does not belong to any menu."
+msgstr ""
+
+#: includes/Admin/MenuTranslationController.php:170
+msgid "Menu has no assigned language."
+msgstr ""
+
+#: includes/Admin/MenuTranslationController.php:176
+msgid "We do not translate the menu in the default language — it is the source."
+msgstr ""
+
+#: includes/Admin/MenuTranslationController.php:181
+msgid "No source menu found to translate from."
+msgstr ""
+
+#: includes/Admin/MenuTranslationController.php:194 includes/Admin/TaxonomyTranslationController.php:142 includes/Strings/StringAutoTranslator.php:52
+msgid "Translation failed."
+msgstr ""
+
+#: includes/Admin/MenuTranslationController.php:82
+msgid "Translate label"
+msgstr ""
+
+#: includes/Admin/MetaBoxController.php:25 includes/Integrations/Elementor/ElementorEditorPanel.php:129 includes/Integrations/Elementor/ElementorRetranslate.php:171 includes/Integrations/GutenbergIntegration.php:111 templates/admin/taxonomy/term-translations.php:11
+msgid "TapLang – Translations"
+msgstr ""
+
+#: includes/Admin/Onboarding/OnboardingController.php:50
+msgid "Security check failed. Please try again."
+msgstr ""
+
+#: includes/Admin/PostListColumns.php:113
+msgid "Original changed"
+msgstr ""
+
+#: includes/Admin/PostListColumns.php:176 includes/Admin/TaxonomyListColumns.php:139
+msgid "Create translation: %s"
+msgstr ""
+
+#: includes/Admin/PostListColumns.php:49
+msgid "Needs update only"
+msgstr ""
+
+#: includes/Admin/PostListColumns.php:83 includes/Admin/TaxonomyListColumns.php:22
+msgid "Translations"
+msgstr ""
+
+#: includes/Admin/PostListColumns.php:98 includes/Admin/TaxonomyListColumns.php:33
+msgid "Configure languages"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:103
+msgid "Subdirectory (example.com/en/page/)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:104
+msgid "Subdomain (en.example.com/page/) – requires DNS"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:105
+msgid "URL parameter (?lang=en)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:129
+msgid "Visitor language detection"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:132
+msgid "Auto-detection"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:137
+msgid "On first visit, redirect the guest to their browser language (Accept-Language)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:140
+msgid "The choice is remembered in a cookie, so detection runs only once per guest. Editors and administrators are not redirected."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:142
+msgid "Note: with full-page caching (HTML served bypassing PHP), the redirect may not work on the first visit — exclude the homepage from cache or configure the redirect at the server level."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:147
+msgid "Remember choice for"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:151
+msgid "days"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:156
+msgid "String translations"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:159
+msgid "String discovery"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:164
+msgid "Collect texts encountered while the site is running"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:167
+msgid "Catches texts that a file scan won't find (e.g. assembled dynamically). Enable while clicking through the site and turn off afterwards — while enabled, every request writes something to the database."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:173
+msgid "Enabled content types"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:176 templates/admin/bulk-translate.php:42
+msgid "Content types"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:192
+msgid "Unchecked types will not get a translations column, meta boxes, or bulk actions."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:197 includes/Integrations/MenuIntegration.php:133 includes/Integrations/MenuIntegration.php:151
+msgid "Language switcher"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:200
+msgid "Switcher appearance"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:205
+msgid "Match theme (recommended) – no plugin CSS"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:206
+msgid "Default plugin style – custom CSS"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:219
+msgid "Flags"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:224
+msgid "Flag and language name"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:225
+msgid "Flag and code (PL, EN…)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:226
+msgid "Flag only"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:227
+msgid "No flags"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:241
+msgid "Flags are bundled with the plugin (SVG) — the site does not query any external server. The shortcode can override this with the show_flags attribute."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:248
+msgid "Insert the language switcher on any page or in a widget:"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:25
+msgid "TapLang – Settings"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:252 includes/Integrations/Elementor/ElementorFieldProvider.php:294 includes/Integrations/Elementor/ElementorFieldProvider.php:299
+msgid "Description"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:257
+msgid "Basic switcher (list)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:261
+msgid "With language names and flags"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:265
+msgid "As a dropdown list"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:270
+msgid "You can also add the switcher to a navigation menu: Appearance → Menus → \"TapLang Switcher\" section. There the switcher always looks like the theme's native dropdown submenu, regardless of the \"Switcher appearance\" setting above (that setting only applies to the shortcode)."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:274
+msgid "Save settings"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:29
+msgid "Settings saved."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:290
+msgid "A language without its own logo uses the logo set in the theme. Works for themes using the_custom_logo()."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:310
+msgid "(theme logo)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:318
+msgid "Choose"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:322 includes/Admin/SettingsPage.php:417
+msgid "Remove"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:33
+msgid "Active languages"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:330
+msgid "Save logos"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:342 templates/admin/bulk-translate.php:97
+msgid "MyMemory API today:"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:351
+msgid "Limit raised to 1000/day thanks to the provided email."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:352
+msgid "Enter your MyMemory email below to raise the limit to 1000/day."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:36
+msgid "Logo per language"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:368 includes/Integrations/MenuIntegration.php:239
+msgid "Language"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:369
+msgid "Code"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:370
+msgid "URL slug"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:371
+msgid "Default"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:372
+msgid "Public"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:373
+msgid "Actions"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:384 templates/admin/onboarding/wizard-wrapper.php:13
+msgid "Default language"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:388
+msgid "Set this language as default? Existing entries will keep their language assignment — only which language is unprefixed in URLs and is the source of translations will change."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:389
+msgid "Set as default"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:39
+msgid "API usage"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:395
+msgid "always visible"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:400
+msgid "Visible – turn off"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:406
+msgid "Hidden – turn on"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:412
+msgid "Site language – cannot be removed"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:416
+msgid "Remove this language? Posts will not be deleted, but the language will disappear from the plugin. If you only want to temporarily hide it from visitors, use the switch in the \"Public\" column instead."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:427
+msgid "A hidden language disappears from the switcher, the menu, and hreflang tags, and its URLs return 404 for visitors. Logged-in editors still see it and can translate content in the background."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:430
+msgid "Add a language"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:435
+msgid "— choose —"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:445
+msgid "Add language"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:45 templates/admin/onboarding/wizard-wrapper.php:15
+msgid "Translation API"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:52
+msgid "free"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:55
+msgid "Manual (no API)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:61
+msgid "MyMemory email"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:65
+msgid "Raises the daily limit from 100 to 1000 requests."
+msgstr ""
+
+#: includes/Admin/AdminController.php:239
+msgid "Select at least one target language."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:95
+msgid "URL structure"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:98
+msgid "URL type"
+msgstr ""
+
+#: includes/Admin/TaxonomyTranslationController.php:124
+msgid "The term has no assigned language."
+msgstr ""
+
+#: includes/Admin/TaxonomyTranslationController.php:130
+msgid "We do not translate a term in the default language — it is the source."
+msgstr ""
+
+#: includes/Admin/TaxonomyTranslationController.php:135
+msgid "No source term found to translate from."
+msgstr ""
+
+#: includes/Admin/TaxonomyTranslationController.php:98
+msgid "The term translation has been created."
+msgstr ""
+
+#: includes/Core/ContentCloner.php:34
+msgid "The post does not exist or is a revision."
+msgstr ""
+
+#: includes/Core/ContentCloner.php:38 includes/Core/TermCloner.php:27
+msgid "A translation for this language already exists."
+msgstr ""
+
+#: includes/Core/MenuCloner.php:41
+msgid "The menu does not exist."
+msgstr ""
+
+#: includes/Core/MenuCloner.php:45
+msgid "A translation of this menu already exists."
+msgstr ""
+
+#: includes/Core/MenuCloner.php:54
+msgid "The menu is already in this language."
+msgstr ""
+
+#: includes/Core/Plugin.php:301
+msgid "Every 5 minutes (TapLang)"
+msgstr ""
+
+#: includes/Core/TermCloner.php:23
+msgid "The term does not exist."
+msgstr ""
+
+#: includes/Core/TranslationQueue.php:252
+msgid "The source post does not exist."
+msgstr ""
+
+#: includes/Core/TranslationQueue.php:274
+msgid "The source term does not exist."
+msgstr ""
+
+#: includes/Core/TranslationQueue.php:295
+msgid "The source menu does not exist."
+msgstr ""
+
+#: includes/Admin/IntegrationsPage.php:105 includes/Helpers/SecurityHelper.php:16
+msgid "Security error. Please refresh the page and try again."
+msgstr ""
+
+#: includes/Integrations/Acf/AcfIntegration.php:27
+msgid "Advanced Custom Fields"
+msgstr ""
+
+#: includes/Integrations/Acf/AcfIntegration.php:31
+msgid "Translates ACF fields — including repeaters, groups, flexible content, and clone fields — and tracks their changes against the original."
+msgstr ""
+
+#: includes/Integrations/Acf/AcfIntegration.php:83
+msgid "Translate field"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorFieldProvider.php:55 includes/Integrations/Elementor/ElementorIntegration.php:17
+msgid "Elementor"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorIntegration.php:21
+msgid "Translates texts in Elementor widgets — headings, text, buttons, tabs, accordions, lists and more — and skips the post content on pages built with Elementor, which Elementor regenerates itself."
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorFieldProvider.php:129
+#. translators: 1: Elementor widget name (e.g. Heading), 2: widget setting name (e.g. Title)
+msgid "Elementor: %1$s › %2$s"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorFieldProvider.php:290 includes/Integrations/Elementor/ElementorFieldProvider.php:291
+msgid "Text"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorFieldProvider.php:292
+msgid "Caption"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorFieldProvider.php:296
+msgid "Name"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorFieldProvider.php:297
+msgid "Job title"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorFieldProvider.php:300
+msgid "Inner text"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorFieldProvider.php:301
+msgid "Link text"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorFieldProvider.php:302
+msgid "Carousel name"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorFieldProvider.php:303
+msgid "Tab title"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorFieldProvider.php:304
+msgid "Tab content"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorFieldProvider.php:305
+msgid "Item title"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorEditorPanel.php:164 includes/Integrations/Elementor/ElementorEditorPanel.php:215
+msgid "Show changes"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorEditorPanel.php:172
+#. translators: %s: title of the original page (link)
+msgid "Original: %s"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorEditorPanel.php:217
+msgid "Marked as up to date."
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorEditorPanel.php:224 includes/Integrations/Elementor/ElementorRetranslate.php:179
+msgid "Retranslate from original"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorRetranslate.php:183
+msgid "Translates all texts of this widget again from the original page. You can undo it with Ctrl+Z; save the page to keep the result."
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorEditorPanel.php:227
+#. translators: %d: number of translated fields
+msgid "Fields translated from the original: %d. Save the page to keep the change (Ctrl+Z undoes it)."
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorEditorPanel.php:228 includes/Integrations/Elementor/ElementorRetranslate.php:82
+msgid "This widget has no texts to translate in the original."
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorEditorPanel.php:207
+#. translators: %d: number of changed fields
+msgid "The original has changed since this translation was last updated: %d field to update."
+msgid_plural "The original has changed since this translation was last updated: %d fields to update."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Integrations/Forms/Cf7FieldProvider.php:169
+msgid "Form: text"
+msgstr ""
+
+#: includes/Integrations/Forms/Cf7FieldProvider.php:175
+#. translators: %s: CF7 validation message key
+msgid "Message: %s"
+msgstr ""
+
+#: includes/Integrations/Forms/Cf7FieldProvider.php:186
+msgid "Autoresponder: subject"
+msgstr ""
+
+#: includes/Integrations/Forms/Cf7FieldProvider.php:187
+msgid "Autoresponder: body"
+msgstr ""
+
+#: includes/Integrations/Forms/Cf7FieldProvider.php:191
+msgid "Email: subject"
+msgstr ""
+
+#: includes/Integrations/Forms/Cf7FieldProvider.php:192
+msgid "Email: body"
+msgstr ""
+
+#: includes/Integrations/Forms/Cf7Integration.php:29 includes/Integrations/Forms/Cf7FieldProvider.php:32
+msgid "Contact Form 7"
+msgstr ""
+
+#: includes/Integrations/Forms/Cf7Integration.php:33
+msgid "Translates form labels and placeholders, email message templates, and validation messages. After a page is translated, swaps its form for the version in the same language."
+msgstr ""
+
+#: includes/Integrations/GutenbergIntegration.php:112 templates/admin/menu/menu-translations.php:53 templates/admin/metabox/translations-metabox.php:57 templates/admin/taxonomy/term-translations.php:46
+msgid "Create"
+msgstr ""
+
+#: includes/Integrations/GutenbergIntegration.php:114
+msgid "No languages configured."
+msgstr ""
+
+#: includes/Integrations/GutenbergIntegration.php:115 templates/admin/metabox/translate-page-modal.php:14 templates/admin/metabox/translate-page-modal.php:18
+msgid "Translate the whole page"
+msgstr ""
+
+#: includes/Integrations/GutenbergIntegration.php:117
+msgid "Translate selection"
+msgstr ""
+
+#: includes/Integrations/GutenbergIntegration.php:119
+msgid "MyMemory API:"
+msgstr ""
+
+#: includes/Integrations/GutenbergIntegration.php:120
+msgid "Now editing"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorEditorPanel.php:223 includes/Integrations/GutenbergIntegration.php:121
+msgid "TapLang: Translation error. Check the console."
+msgstr ""
+
+#: includes/Integrations/GutenbergIntegration.php:122 templates/admin/partials/changes-modal.php:15 templates/admin/partials/changes-modal.php:19
+msgid "Changes in original"
+msgstr ""
+
+#: includes/Integrations/GutenbergIntegration.php:123
+msgid "The translation is up to date."
+msgstr ""
+
+#: includes/Integrations/GutenbergIntegration.php:124
+msgid "The original has changed since the last sync. Select the fields you want to re-translate:"
+msgstr ""
+
+#: includes/Integrations/GutenbergIntegration.php:125 templates/admin/partials/changes-modal.php:61
+msgid "Translate selected"
+msgstr ""
+
+#: includes/Integrations/GutenbergIntegration.php:126 templates/admin/partials/changes-modal.php:64
+msgid "Leave as is"
+msgstr ""
+
+#: includes/Integrations/GutenbergIntegration.php:127 templates/admin/metabox/translate-page-modal.php:20 templates/admin/partials/changes-modal.php:21 templates/admin/partials/changes-modal.php:70
+msgid "Close"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorEditorPanel.php:221 includes/Integrations/GutenbergIntegration.php:131
+msgid "Translated and saved %1$d of %2$d fields. The rest remained on the changes list."
+msgstr ""
+
+#: includes/Integrations/GutenbergIntegration.php:132 templates/admin/metabox/translate-page-modal.php:45 templates/admin/partials/changes-modal.php:67
+msgid "Retry remaining"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorEditorPanel.php:222 includes/Integrations/GutenbergIntegration.php:133
+msgid "Reload page"
+msgstr ""
+
+#: includes/Integrations/GutenbergIntegration.php:134 templates/admin/metabox/translate-page-modal.php:48
+msgid "Cancel"
+msgstr ""
+
+#: includes/Integrations/GutenbergIntegration.php:137 templates/admin/metabox/translate-page-modal.php:28
+msgid "The existing content of this translation will be overwritten by machine translation."
+msgstr ""
+
+#: includes/Integrations/Seo/YoastIntegration.php:23
+msgid "Yoast SEO"
+msgstr ""
+
+#: includes/Integrations/Seo/YoastIntegration.php:27
+msgid "Translates the SEO title, meta description, and Open Graph/Twitter text saved by Yoast."
+msgstr ""
+
+#: includes/Integrations/Seo/YoastIntegration.php:40 includes/Integrations/Seo/RankMathIntegration.php:43
+msgid "SEO title"
+msgstr ""
+
+#: includes/Integrations/Seo/YoastIntegration.php:41 includes/Integrations/Seo/RankMathIntegration.php:44
+msgid "Meta description"
+msgstr ""
+
+#: includes/Integrations/Seo/YoastIntegration.php:42
+msgid "Open Graph title"
+msgstr ""
+
+#: includes/Integrations/Seo/YoastIntegration.php:43
+msgid "Open Graph description"
+msgstr ""
+
+#: includes/Integrations/Seo/YoastIntegration.php:44 includes/Integrations/Seo/RankMathIntegration.php:47
+msgid "Twitter title"
+msgstr ""
+
+#: includes/Integrations/Seo/YoastIntegration.php:45 includes/Integrations/Seo/RankMathIntegration.php:48
+msgid "Twitter description"
+msgstr ""
+
+#: includes/Integrations/Seo/YoastIntegration.php:46 includes/Integrations/Seo/RankMathIntegration.php:49
+msgid "Breadcrumb title"
+msgstr ""
+
+#: includes/Integrations/Seo/YoastIntegration.php:47 includes/Integrations/Seo/RankMathIntegration.php:50
+msgid "Focus keyword"
+msgstr ""
+
+#: includes/Integrations/Seo/RankMathIntegration.php:24
+msgid "Rank Math SEO"
+msgstr ""
+
+#: includes/Integrations/Seo/RankMathIntegration.php:28
+msgid "Translates the SEO title, meta description, Open Graph/Twitter text, and breadcrumb title. Excludes content in hidden languages from the sitemap."
+msgstr ""
+
+#: includes/Integrations/Seo/RankMathIntegration.php:45
+msgid "Facebook title"
+msgstr ""
+
+#: includes/Integrations/Seo/RankMathIntegration.php:46
+msgid "Facebook description"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorRetranslate.php:70 includes/REST/TranslationEndpoint.php:189
+msgid "Original to translate from was not found."
+msgstr ""
+
+#: includes/REST/TranslationEndpoint.php:222
+msgid "Post not found."
+msgstr ""
+
+#: includes/Strings/StringAutoTranslator.php:31
+msgid "This string was not found in the registry."
+msgstr ""
+
+#: includes/Strings/StringAutoTranslator.php:39
+msgid "Choose a language other than the default."
+msgstr ""
+
+#: includes/Strings/StringAutoTranslator.php:61
+msgid "The translation lost or corrupted one of the placeholders — fix it manually."
+msgstr ""
+
+#: includes/Translation/PostTranslator.php:183
+msgid "The translation corrupted variables in the text — field skipped."
+msgstr ""
+
+#: includes/Translation/Providers/MyMemoryProvider.php:154
+msgid "Connection error: %s"
+msgstr ""
+
+#: includes/Translation/Providers/MyMemoryProvider.php:164
+msgid "Daily MyMemory API limit exceeded. Try again tomorrow."
+msgstr ""
+
+#: includes/Translation/Providers/MyMemoryProvider.php:171
+msgid "The API returned HTTP error %d."
+msgstr ""
+
+#: includes/Translation/Providers/MyMemoryProvider.php:181
+msgid "Invalid API response."
+msgstr ""
+
+#: includes/Translation/Providers/MyMemoryProvider.php:185
+msgid "Unknown API error."
+msgstr ""
+
+#: includes/Translation/Providers/MyMemoryProvider.php:306
+msgid "TapLang: You have already used %d of your 1000 daily MyMemory translations (80%% of the limit)."
+msgstr ""
+
+#: includes/Translation/UsageTracker.php:48
+msgid "Manual translation"
+msgstr ""
+
+#: templates/admin/bulk-translate.php:120
+msgid "Count"
+msgstr ""
+
+#: templates/admin/bulk-translate.php:135
+msgid "Processing…"
+msgstr ""
+
+#: templates/admin/bulk-translate.php:136
+msgid "Process now"
+msgstr ""
+
+#: templates/admin/bulk-translate.php:139 templates/admin/strings-page.php:208
+msgid "Stop"
+msgstr ""
+
+#: templates/admin/bulk-translate.php:14
+msgid "TapLang – Bulk Translation"
+msgstr ""
+
+#: templates/admin/bulk-translate.php:142
+msgid "Retry failed"
+msgstr ""
+
+#: templates/admin/bulk-translate.php:145
+msgid "Clear completed"
+msgstr ""
+
+#: templates/admin/bulk-translate.php:150
+msgid "The queue is also processed automatically every 5 minutes via WP-Cron. \"Process now\" processes batches back-to-back until the queue is empty, the daily API limit is reached, or you click \"Stop\" — useful when WP-Cron is disabled."
+msgstr ""
+
+#: templates/admin/bulk-translate.php:18
+msgid "Configure at least one additional language to run bulk translation."
+msgstr ""
+
+#: templates/admin/bulk-translate.php:26
+msgid "Start new translation"
+msgstr ""
+
+#: templates/admin/bulk-translate.php:29 templates/admin/onboarding/wizard-wrapper.php:14
+msgid "Target languages"
+msgstr ""
+
+#: templates/admin/bulk-translate.php:54
+msgid "Taxonomies"
+msgstr ""
+
+#: templates/admin/bulk-translate.php:67
+msgid "Menus"
+msgstr ""
+
+#: templates/admin/bulk-translate.php:79
+msgid "Scope"
+msgstr ""
+
+#: templates/admin/bulk-translate.php:83
+msgid "Only missing or outdated translations"
+msgstr ""
+
+#: templates/admin/bulk-translate.php:90
+msgid "Start"
+msgstr ""
+
+#: templates/admin/bulk-translate.php:94
+msgid "Queue progress"
+msgstr ""
+
+#: templates/admin/menu/menu-translations.php:16
+msgid "TapLang – translations for menu \"%s\""
+msgstr ""
+
+#: templates/admin/menu/menu-translations.php:25 templates/admin/metabox/translations-metabox.php:16 templates/admin/taxonomy/term-translations.php:16
+msgid "Configure languages →"
+msgstr ""
+
+#: templates/admin/menu/menu-translations.php:39 templates/admin/metabox/translations-metabox.php:30 templates/admin/taxonomy/term-translations.php:30
+msgid "← Current"
+msgstr ""
+
+#: templates/admin/menu/menu-translations.php:63 templates/admin/taxonomy/term-translations.php:58
+msgid "Create and translate"
+msgstr ""
+
+#: templates/admin/menu/menu-translations.php:76
+msgid "Translate all labels"
+msgstr ""
+
+#: templates/admin/menu/menu-translations.php:79
+msgid "Fills in the item fields — click \"Save Menu\" to make it permanent."
+msgstr ""
+
+#: templates/admin/menu/menu-translations.php:85
+msgid "Language of this menu:"
+msgstr ""
+
+#: templates/admin/menu/menu-translations.php:94
+msgid "Saved together with the menu."
+msgstr ""
+
+#: templates/admin/metabox/changes-panel.php:21
+msgid "This translation uses a different page template than the original — it may render with a different layout."
+msgstr ""
+
+#: templates/admin/metabox/changes-panel.php:23
+msgid "Sync template with original"
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorEditorPanel.php:167 includes/Integrations/Elementor/ElementorEditorPanel.php:216 templates/admin/metabox/changes-panel.php:31
+msgid "Translation is up to date — the original has not changed since the last sync."
+msgstr ""
+
+#: includes/Integrations/Elementor/ElementorEditorPanel.php:163 templates/admin/metabox/changes-panel.php:46
+msgid "View the differences and decide whether to translate them."
+msgstr ""
+
+#: templates/admin/metabox/translate-page-modal.php:42 templates/admin/metabox/translations-metabox.php:88
+msgid "Translate this page"
+msgstr ""
+
+#: templates/admin/metabox/translations-metabox.php:41 templates/admin/metabox/translations-metabox.php:45
+msgid "Draft"
+msgstr ""
+
+#: templates/admin/metabox/translations-metabox.php:43
+msgid "Needs update"
+msgstr ""
+
+#: templates/admin/metabox/translations-metabox.php:66
+msgid "Language of this post:"
+msgstr ""
+
+#: templates/admin/onboarding/step-1.php:15
+msgid "Step 1: Choose the default language"
+msgstr ""
+
+#: templates/admin/onboarding/step-1.php:17
+msgid "This is the language you create content in. It will be the source language for all translations."
+msgstr ""
+
+#: templates/admin/onboarding/step-1.php:21
+msgid "Default site language:"
+msgstr ""
+
+#: templates/admin/onboarding/step-1.php:23
+msgid "— choose a language —"
+msgstr ""
+
+#: templates/admin/onboarding/step-1.php:35 templates/admin/onboarding/step-2.php:46
+msgid "Next →"
+msgstr ""
+
+#: templates/admin/onboarding/step-2.php:15
+msgid "Step 2: Add target languages"
+msgstr ""
+
+#: templates/admin/onboarding/step-2.php:17
+msgid "Select the languages you want to translate your site content into. You can add more languages later in the settings."
+msgstr ""
+
+#: templates/admin/onboarding/step-2.php:43 templates/admin/onboarding/step-3.php:59
+msgid "Back"
+msgstr ""
+
+#: templates/admin/onboarding/step-3.php:14
+msgid "Free limit:"
+msgstr ""
+
+#: templates/admin/onboarding/step-3.php:15
+msgid "Without email: 100 translations/day • With email: 1000 translations/day"
+msgstr ""
+
+#: templates/admin/onboarding/step-3.php:21
+msgid "Email address (optional):"
+msgstr ""
+
+#: templates/admin/onboarding/step-3.php:35
+msgid "Your email is sent to %s solely to identify the API user. It never reaches TapLang servers."
+msgstr ""
+
+#: templates/admin/onboarding/step-3.php:62
+msgid "Finish setup ✓"
+msgstr ""
+
+#: templates/admin/onboarding/step-3.php:7
+msgid "Step 3: Set up the translation API"
+msgstr ""
+
+#: templates/admin/onboarding/step-3.php:9
+msgid "TapLang uses the free MyMemory API for automatic translation. Provide your email address to get a higher limit (1000 instead of 100 requests per day)."
+msgstr ""
+
+#: templates/admin/onboarding/wizard-wrapper.php:7
+msgid "Plugin setup"
+msgstr ""
+
+#: templates/admin/strings-page.php:100
+msgid "Theme and plugin options"
+msgstr ""
+
+#: templates/admin/strings-page.php:102
+msgid "Texts entered on custom settings pages (e.g. \"Footer settings\") live in the wp_options table, so the theme scan does not see them. Specify the option keys, and TapLang will pull their values into the list below and swap them on the front end. A key can end with an asterisk — options_* covers an entire ACF options page."
+msgstr ""
+
+#: templates/admin/strings-page.php:105
+msgid "When automatic translation is enabled, the value of each option listed here is sent to the configured translation provider. Only add options that hold user-facing text, never ones containing API keys, passwords or other secrets."
+msgstr ""
+
+#: templates/admin/strings-page.php:118
+msgid "remove"
+msgstr ""
+
+#: templates/admin/strings-page.php:123
+msgid "No option has been specified yet."
+msgstr ""
+
+#: templates/admin/strings-page.php:132
+msgid "e.g. footer_settings or options_*"
+msgstr ""
+
+#: templates/admin/strings-page.php:134
+msgid "Add option"
+msgstr ""
+
+#: templates/admin/strings-page.php:135
+msgid "Start typing — we'll suggest keys already in the database."
+msgstr ""
+
+#: templates/admin/strings-page.php:144
+msgid "Load option values"
+msgstr ""
+
+#: templates/admin/strings-page.php:147
+msgid "Adds the current texts from these options to the list (the \"options\" group). Repeat after every settings change."
+msgstr ""
+
+#: templates/admin/strings-page.php:156
+msgid "Language:"
+msgstr ""
+
+#: templates/admin/strings-page.php:166
+msgid "Group:"
+msgstr ""
+
+#: templates/admin/strings-page.php:168
+msgid "All"
+msgstr ""
+
+#: templates/admin/strings-page.php:171
+msgid "(no domain)"
+msgstr ""
+
+#: templates/admin/strings-page.php:178
+msgid "Untranslated only"
+msgstr ""
+
+#: templates/admin/strings-page.php:182
+msgid "Search in texts…"
+msgstr ""
+
+#: templates/admin/strings-page.php:184
+msgid "Filter"
+msgstr ""
+
+#: templates/admin/strings-page.php:190
+msgid "Translated: %1$d of %2$d"
+msgstr ""
+
+#: templates/admin/strings-page.php:20
+msgid "TapLang – String Translations"
+msgstr ""
+
+#: templates/admin/strings-page.php:205
+msgid "Auto-translate selected"
+msgstr ""
+
+#: templates/admin/strings-page.php:23
+msgid "Texts hardcoded in the theme and plugins (buttons, labels, footer) are not stored in the database, so post translation does not cover them. Translate them here once, and TapLang will swap them on the front end for every language other than the default."
+msgstr ""
+
+#: templates/admin/strings-page.php:233
+msgid "Original"
+msgstr ""
+
+#: templates/admin/strings-page.php:234
+msgid "Group"
+msgstr ""
+
+#: templates/admin/strings-page.php:235
+msgid "Translation"
+msgstr ""
+
+#: templates/admin/strings-page.php:242
+msgid "No strings yet. Click \"Scan theme\" to discover them."
+msgstr ""
+
+#: templates/admin/strings-page.php:261
+msgid "context: %s"
+msgstr ""
+
+#: includes/Integrations/Acf/AcfIntegration.php:82 templates/admin/strings-page.php:277
+msgid "Translate"
+msgstr ""
+
+#: templates/admin/strings-page.php:280
+msgid "— automatic"
+msgstr ""
+
+#: templates/admin/strings-page.php:307
+msgid "Save translations"
+msgstr ""
+
+#: templates/admin/strings-page.php:33
+msgid "Scan complete — %d strings found in the theme."
+msgstr ""
+
+#: templates/admin/strings-page.php:45
+msgid "Translations saved: %d."
+msgstr ""
+
+#: templates/admin/strings-page.php:57
+msgid "Loaded %d texts from theme and plugin options."
+msgstr ""
+
+#: templates/admin/strings-page.php:69
+msgid "Rejected %d translations — they lost a placeholder (e.g. %%s) present in the original."
+msgstr ""
+
+#: templates/admin/strings-page.php:79
+msgid "Add at least one language other than the default to translate strings."
+msgstr ""
+
+#: templates/admin/strings-page.php:91
+msgid "Scan theme"
+msgstr ""
+
+#: templates/admin/strings-page.php:94
+msgid "Searches the PHP files of the active theme (and parent theme) for texts to translate."
+msgstr ""
+
+#: templates/admin/taxonomy/term-language-field.php:10
+msgid "Language (TapLang)"
+msgstr ""
+
+#: templates/admin/taxonomy/term-language-field.php:19
+msgid "Which language this term belongs to."
+msgstr ""
+
+#: templates/admin/taxonomy/term-translations.php:88
+msgid "Translate this term"
+msgstr ""
+
+#: templates/admin/taxonomy/term-translations.php:91
+msgid "Fills in the name and description fields — save to make it permanent."
+msgstr ""
+
+#: templates/admin/taxonomy/term-translations.php:97
+msgid "Language of this term:"
+msgstr ""
+
+
+#: includes/Admin/BulkTranslateController.php:92
+msgid "Added %d page to the translation queue."
+msgid_plural "Added %d pages to the translation queue."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Integrations/Elementor/ElementorEditorPanel.php:159 includes/Integrations/Elementor/ElementorEditorPanel.php:212 templates/admin/metabox/changes-panel.php:40
+msgid "Changes in original (%d)"
+msgid_plural "Changes in original (%d)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/admin/partials/changes-modal.php:31
+msgid "The original has changed in %d field since this translation was last updated. Select the fields you want to re-translate:"
+msgid_plural "The original has changed in %d fields since this translation was last updated. Select the fields you want to re-translate:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/AdminController.php:61 includes/Admin/AdminController.php:62
+msgid "Overview"
+msgstr ""
+
+#: includes/Admin/OverviewPage.php:38
+msgid "No translation"
+msgstr ""
+
+#: includes/Admin/OverviewPage.php:39
+msgid "Not translated yet"
+msgstr ""
+
+#: includes/Admin/OverviewPage.php:41 includes/Admin/OverviewPage.php:52
+msgid "To publish"
+msgstr ""
+
+#: includes/Admin/OverviewPage.php:42 includes/Admin/OverviewPage.php:53
+msgid "Done"
+msgstr ""
+
+#: includes/Admin/OverviewPage.php:49
+msgid "To do"
+msgstr ""
+
+#: includes/Admin/OverviewPage.php:50
+msgid "To translate"
+msgstr ""
+
+#: includes/Admin/OverviewPage.php:51
+msgid "Changed in original"
+msgstr ""
+
+#: includes/Admin/DashboardWidget.php:28
+msgid "TapLang – Translation status"
+msgstr ""
+
+#: templates/admin/overview-page.php:26
+msgid "TapLang – Translation overview"
+msgstr ""
+
+#: templates/admin/overview-page.php:31
+msgid "Setup complete. Below you can see what is left to translate."
+msgstr ""
+
+#: templates/admin/overview-page.php:42 templates/admin/dashboard-widget.php:21
+msgid "Add at least one language other than the default one to see the translation status."
+msgstr ""
+
+#: templates/admin/overview-page.php:49 templates/admin/dashboard-widget.php:26
+msgid "No content types are enabled for translation."
+msgstr ""
+
+#: templates/admin/overview-page.php:57 templates/admin/dashboard-widget.php:32
+msgid "Fully translated"
+msgstr ""
+
+#: templates/admin/overview-page.php:74
+msgid "“Fully translated” counts content available in every language; the other numbers count individual translations (one per content item and language)."
+msgstr ""
+
+#: templates/admin/overview-page.php:77
+msgid "Languages"
+msgstr ""
+
+#: templates/admin/overview-page.php:83
+msgid "Progress"
+msgstr ""
+
+#: templates/admin/overview-page.php:107
+msgid "hidden"
+msgstr ""
+
+#: templates/admin/overview-page.php:156
+msgid "All content types"
+msgstr ""
+
+#: templates/admin/overview-page.php:173
+msgid "Details"
+msgstr ""
+
+#: templates/admin/overview-page.php:174
+msgid "Last change"
+msgstr ""
+
+#: templates/admin/overview-page.php:184
+msgid "There is no published content of the enabled types yet."
+msgstr ""
+
+#: templates/admin/overview-page.php:186
+msgid "Everything is translated, published and up to date."
+msgstr ""
+
+#: templates/admin/overview-page.php:188
+msgid "Nothing in this view."
+msgstr ""
+
+#: templates/admin/overview-page.php:201
+msgid "Copy of the original, not translated yet"
+msgstr ""
+
+#: templates/admin/overview-page.php:204 templates/admin/dashboard-widget.php:72
+msgid "No differences any more"
+msgstr ""
+
+#: templates/admin/overview-page.php:216
+msgid "Original modified: %s"
+msgstr ""
+
+#: templates/admin/overview-page.php:218
+msgid "Translation modified: %s"
+msgstr ""
+
+#: templates/admin/overview-page.php:244 templates/admin/dashboard-widget.php:81
+msgid "%s ago"
+msgstr ""
+
+#: templates/admin/dashboard-widget.php:62
+msgid "Recently changed originals"
+msgstr ""
+
+#: templates/admin/dashboard-widget.php:64
+msgid "No translation is waiting for an update."
+msgstr ""
+
+#: templates/admin/dashboard-widget.php:100
+msgid "See full overview →"
+msgstr ""
+
+#: templates/admin/overview-page.php:207 templates/admin/dashboard-widget.php:75
+msgid "%d field changed"
+msgid_plural "%d fields changed"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/admin/dashboard-widget.php:24 templates/admin/overview-page.php:45
+msgid "Run the setup wizard →"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:30
+msgid "The default language cannot be removed. Set another language as the default first."
+msgstr ""
+
+#: includes/Admin/ChangesDiffRenderer.php:41
+msgid "Excerpt"
+msgstr ""
+
+#: includes/Integrations/Acf/AcfFieldProvider.php:54
+msgid "ACF field: %s"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:63
+msgid "Provider"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:266
+msgid "Shortcode"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:289
+msgid "Uninstalling the plugin"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:292
+msgid "Data on uninstall"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:297
+msgid "Remove all TapLang settings and data when the plugin is uninstalled"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:300
+msgid "By default, uninstalling the plugin keeps your configured languages and settings (e.g. in case you reinstall it). Check this to permanently delete all TapLang data from the database when the plugin is uninstalled."
+msgstr ""
+
+#: templates/admin/cf7/forms-translations.php:9
+msgid "TapLang – form translations"
+msgstr ""
+
+#: templates/admin/cf7/forms-translations.php:15
+msgid "Form"
+msgstr ""
+
+#: includes/Admin/AdminBarSwitcher.php:26 includes/Admin/AdminController.php:50 includes/Admin/AdminController.php:51
+msgid "TapLang"
+msgstr ""
+
+#: includes/Translation/UsageTracker.php:48
+msgid "MyMemory"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:210
+msgid "— translated in place (no copies), managed by its integration"
+msgstr ""
+
+#: includes/Core/ContentCloner.php:41
+msgid "This content type is translated in place and cannot be cloned."
+msgstr ""
+
+#: includes/Core/TermCloner.php:28
+msgid "This taxonomy is translated in place and cannot be cloned."
+msgstr ""
+
+#: includes/InPlace/Admin/AdminHooks.php:92
+msgid "Translate automatically"
+msgstr ""
+
+#: includes/InPlace/Admin/AdminHooks.php:94
+msgid "Done — review the text and click Update to save."
+msgstr ""
+
+#: includes/InPlace/Admin/AdminHooks.php:95
+msgid "Some fields could not be translated and were left unchanged."
+msgstr ""
+
+#: includes/InPlace/Admin/AdminHooks.php:96
+msgid "Automatic translation failed."
+msgstr ""
+
+#: includes/InPlace/Admin/AdminHooks.php:97
+msgid "Replace the texts already entered in this tab with an automatic translation?"
+msgstr ""
+
+#: includes/InPlace/Admin/StatusLabels.php:15
+msgid "Up to date"
+msgstr ""
+
+#: includes/InPlace/Admin/StatusLabels.php:19
+msgid "Partly translated"
+msgstr ""
+
+#: includes/InPlace/Admin/StatusLabels.php:21
+msgid "Not translated"
+msgstr ""
+
+#: includes/InPlace/FieldRegistry.php:32 includes/InPlace/FieldRegistry.php:75
+msgid "Slug (URL)"
+msgstr ""
+
+#. translators: %d: number of translated copies
+#: includes/InPlace/LegacyCleanup.php:133
+msgid "TapLang: %d translated copy of a product (or other content now translated in place) remains from an earlier version. Move its texts to the Translations tab of the original and delete the copy — otherwise it shows up as a separate item."
+msgid_plural "TapLang: %d translated copies of products (or other content now translated in place) remain from an earlier version. Move their texts to the Translations tab of the originals and delete the copies — otherwise they show up as separate items."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/InPlace/RestController.php:81
+msgid "Unknown target language."
+msgstr ""
+
+#: includes/InPlace/RestController.php:92
+msgid "Automatic translation is turned off. Choose a translation provider in TapLang settings."
+msgstr ""
+
+#. translators: %s: language name
+#: includes/Integrations/WooCommerce/VariationFields.php:50
+msgid "Description (%s)"
+msgstr ""
+
+#: includes/Integrations/WooCommerce/WooCommerceIntegration.php:39
+msgid "Translates products, variations, categories and attribute values in place — one product with shared price, stock and SKU, plus per-language shop, cart and checkout pages."
+msgstr ""
+
+#: includes/Integrations/WooCommerce/WooCommerceIntegration.php:127
+msgid "Variation description"
+msgstr ""
+
+#: includes/Integrations/WooCommerce/WooCommerceIntegration.php:141
+msgid "Product name"
+msgstr ""
+
+#: includes/Integrations/WooCommerce/WooCommerceIntegration.php:144
+msgid "Product short description"
+msgstr ""
+
+#: includes/Integrations/WooCommerce/WooCommerceIntegration.php:147
+msgid "Product description"
+msgstr ""
+
+#: includes/Integrations/WooCommerce/WooCommerceIntegration.php:151
+msgid "Purchase note"
+msgstr ""
+
+#: includes/Integrations/WooCommerce/WooCommerceIntegration.php:159
+msgid "Button text (external products)"
+msgstr ""
+
+#. translators: 1: language name, 2: default language code, e.g. PL
+#: templates/admin/inplace/translations-tabs.php:52
+msgid "Empty fields show the original (%2$s) text in %1$s."
+msgstr ""
+
+#: templates/admin/inplace/translations-tabs.php:60
+msgid "View"
+msgstr ""
+
+#: templates/admin/inplace/translations-tabs.php:68
+msgid "The original changed after this translation. Mark the translation as up to date"
+msgstr ""
+
+#: templates/admin/inplace/translations-tabs.php:102
+msgid "Leave empty to build it from the translated title."
+msgstr ""
+
+#. translators: %s: default language code, e.g. PL
+#: templates/admin/inplace/translations-tabs.php:111
+msgid "Original (%s)"
+msgstr ""
+
+#. translators: %s: language name
+#: includes/InPlace/Admin/BulkActions.php:43
+msgid "TapLang: translate missing texts to %s"
+msgstr ""
+
+#: includes/InPlace/Admin/BulkActions.php:49
+msgid "TapLang: translate missing texts to all languages"
+msgstr ""
+
+#. translators: %d: number of queued translation jobs
+#: includes/InPlace/Admin/BulkActions.php:79
+msgid "Added %d translation to the queue."
+msgid_plural "Added %d translations to the queue."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of skipped items
+#: includes/InPlace/Admin/BulkActions.php:85
+msgid "Skipped %d already translated."
+msgid_plural "Skipped %d already translated."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/InPlace/Translator.php:39
+msgid "The text came back untranslated."
+msgstr ""
+
+#. translators: %s: language name
+#: includes/Integrations/WooCommerce/AttributeLabels.php:152
+msgid "Name (%s)"
+msgstr ""
+
+#: includes/Core/TranslationQueue.php:311
+msgid "The integration that handles this item is turned off or not installed."
+msgstr ""
+
+#: includes/Strings/BulkStringsSource.php:29
+msgid "Theme and plugin texts"
+msgstr ""
+
+#: includes/Strings/BulkStringsSource.php:33
+msgid "Untranslated strings (String Translations screen)"
+msgstr ""
+
+#: includes/Integrations/WooCommerce/AttributeLabelsSource.php:38
+msgid "Attribute names"
+msgstr ""
+
+#: includes/Integrations/WooCommerce/AttributeLabelsSource.php:70
+msgid "This attribute no longer exists."
+msgstr ""
+
+#: includes/Integrations/WooCommerce/WooCommerceIntegration.php:117
+msgid "Products"
+msgstr ""
+
+#: includes/Integrations/WooCommerce/WooCommerceIntegration.php:129
+msgid "Attribute values"
+msgstr ""
+
+#: includes/Integrations/Seo/AbstractSeoIntegration.php:51
+msgid "Empty SEO titles and descriptions in existing translations"
+msgstr ""
+
+#: templates/admin/bulk-translate.php:100
+msgid "Integration items and theme texts are always filled in only where a translation is missing — texts already entered are never overwritten."
+msgstr ""
+
+#: includes/Admin/AdminController.php:197
+msgid "Looking for missing translations…"
+msgstr ""
+
+#. translators: %d: number of jobs added to the translation queue
+#: includes/Admin/AdminController.php:199
+msgid "Added to the queue: %d. Click \"Process now\" or wait for WP-Cron."
+msgstr ""
+
+#: includes/Admin/AdminController.php:200
+msgid "Nothing to add — everything selected is already translated or waiting in the queue."
+msgstr ""
+
+#: includes/Admin/AdminController.php:201
+msgid "Select at least one item to translate."
+msgstr ""
+
+#: includes/Permalinks/PermalinkBaseRegistry.php:142
+msgid "Other"
+msgstr ""
+
+#: includes/Permalinks/PermalinkBasesSource.php:33
+msgid "Addresses"
+msgstr ""
+
+#: includes/Permalinks/PermalinkBasesSource.php:37
+msgid "URL bases (Settings → Permalinks)"
+msgstr ""
+
+#: includes/Permalinks/PermalinkBasesSource.php:66
+msgid "This URL base no longer exists."
+msgstr ""
+
+#. translators: 1: translated URL base, 2: URL base or language prefix it collides with
+#: includes/Permalinks/PermalinkBasesSource.php:81
+msgid "The translation \"%1$s\" collides with \"%2$s\" — enter this base by hand in Settings → Permalinks."
+msgstr ""
+
+#: includes/Permalinks/Admin/PermalinkBasesSettings.php:41
+msgid "URL bases in other languages"
+msgstr ""
+
+#. translators: %d: number of fields filled in by automatic translation
+#: includes/Permalinks/Admin/PermalinkBasesSettings.php:59
+msgid "Filled in: %d. Check the bases and click \"Save Changes\"."
+msgstr ""
+
+#: includes/Permalinks/Admin/PermalinkBasesSettings.php:60
+msgid "Every base already has a translation."
+msgstr ""
+
+#: includes/Permalinks/Admin/PermalinkBasesSettings.php:76
+msgid "The beginning of product, category and tag addresses in each language. Leave a field empty to use the base above."
+msgstr ""
+
+#: includes/Permalinks/Admin/PermalinkBasesSettings.php:105
+msgid "Fill in empty fields automatically"
+msgstr ""
+
+#: includes/Permalinks/Admin/PermalinkBasesSettings.php:120
+msgid "Invalid request."
+msgstr ""
+
+#: includes/Permalinks/Admin/PermalinkBasesSettings.php:169
+msgid "The other permalink settings have been saved."
+msgstr ""
+
+#. translators: 1: translated URL base, 2: language name, 3: language slug used in addresses
+#: includes/Permalinks/Admin/PermalinkBasesSettings.php:183
+msgid "The base \"%1$s\" (%2$s) was not saved: it starts with \"%3$s\", which is a language prefix in addresses."
+msgstr ""
+
+#. translators: 1: translated URL base, 2: language name, 3: another URL base
+#: includes/Permalinks/Admin/PermalinkBasesSettings.php:192
+msgid "The base \"%1$s\" (%2$s) was not saved: it is already used by the base \"%3$s\". Each base needs its own address in every language."
+msgstr ""
+
+#: templates/admin/overview/permalink-bases.php:21
+msgid "URL bases"
+msgstr ""
+
+#: templates/admin/overview/permalink-bases.php:28
+msgid "Every URL base is translated."
+msgstr ""
+
+#: templates/admin/overview/permalink-bases.php:31
+msgid "Edit in Settings → Permalinks →"
+msgstr ""
+
+#: templates/admin/overview/permalink-bases.php:37
+msgid "Used by"
+msgstr ""
+
+#. translators: %d: number of missing URL base translations
+#: templates/admin/overview/permalink-bases.php:26
+msgid "%d URL base translation is missing — addresses in that language use the original base."
+msgid_plural "%d URL base translations are missing — addresses in those languages use the original base."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of changed fields
+#: includes/Admin/PostListColumns.php
+msgid "Original changed (%d field)"
+msgid_plural "Original changed (%d fields)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/admin/create-translation-modal.php
+msgid "The translation is created as a copy of the original. Choose whether to machine-translate it right away."
+msgstr ""
+
+#. translators: %s: link to the settings page
+#: templates/admin/create-translation-modal.php
+msgid "Machine translation is off — choose a translation provider in %s."
+msgstr ""
+
+#: templates/admin/create-translation-modal.php
+msgid "Create a copy to translate manually"
+msgstr ""
+
+#: includes/Admin/AdminController.php
+msgid "Creating a copy…"
+msgstr ""
+
+#: includes/Admin/AdminController.php
+msgid "Creating and translating…"
+msgstr ""
+
+#. translators: 1: number of fields saved, 2: total number of fields
+#: includes/Admin/AdminController.php
+msgid "The translation was created. Translated %1$d of %2$d fields — retry the rest or translate them in the editor."
+msgstr ""
+
+#: includes/Frontend/LanguageSwitcherBlocks.php includes/Integrations/Elementor/LanguageSwitcherWidget.php
+msgid "language"
+msgstr ""
+
+#: includes/Frontend/LanguageSwitcherBlocks.php includes/Integrations/Elementor/LanguageSwitcherWidget.php
+msgid "translation"
+msgstr ""
+
+#: includes/Frontend/LanguageSwitcherBlocks.php includes/Integrations/Elementor/LanguageSwitcherWidget.php
+msgid "flag"
+msgstr ""
+
+#: includes/Frontend/LanguageSwitcherBlocks.php includes/Integrations/Elementor/LanguageSwitcherWidget.php
+msgid "Language Switcher"
+msgstr ""
+
+#: includes/Frontend/LanguageSwitcherBlocks.php
+msgid "Links to the current page in the other languages of the site."
+msgstr ""
+
+#: includes/Frontend/LanguageSwitcherBlocks.php
+msgid "Languages as navigation menu items: a list or a submenu."
+msgstr ""
+
+#: includes/Frontend/LanguageSwitcherBlocks.php
+msgid "Switcher settings"
+msgstr ""
+
+#: includes/Frontend/LanguageSwitcherBlocks.php includes/Integrations/Elementor/LanguageSwitcherWidget.php
+msgid "Display"
+msgstr ""
+
+#: includes/Frontend/LanguageSwitcherBlocks.php includes/Integrations/Elementor/LanguageSwitcherWidget.php
+msgid "List"
+msgstr ""
+
+#: includes/Frontend/LanguageSwitcherBlocks.php includes/Integrations/Elementor/LanguageSwitcherWidget.php
+msgid "Dropdown list"
+msgstr ""
+
+#: includes/Frontend/LanguageSwitcherBlocks.php
+msgid "Submenu"
+msgstr ""
+
+#: includes/Frontend/LanguageSwitcherBlocks.php includes/Integrations/Elementor/LanguageSwitcherWidget.php
+msgid "As in TapLang settings"
+msgstr ""
+
+#: includes/Frontend/LanguageSwitcherBlocks.php
+msgid "Add at least two languages in TapLang settings to use the switcher."
+msgstr ""
+
+#: includes/Frontend/LanguageSwitcherBlocks.php
+msgid "Preview — on the site the links lead to the current page in each language."
+msgstr ""
+
+#: includes/Integrations/Elementor/LanguageSwitcherWidget.php
+msgid "Alignment"
+msgstr ""
+
+#: includes/Integrations/Elementor/LanguageSwitcherWidget.php
+msgid "Left"
+msgstr ""
+
+#: includes/Integrations/Elementor/LanguageSwitcherWidget.php
+msgid "Center"
+msgstr ""
+
+#: includes/Integrations/Elementor/LanguageSwitcherWidget.php
+msgid "Right"
+msgstr ""
+
+#: includes/Integrations/Elementor/LanguageSwitcherWidget.php
+msgid "Text color"
+msgstr ""
+
+#: includes/Integrations/Elementor/LanguageSwitcherWidget.php
+msgid "Hover text color"
+msgstr ""
+
+#: includes/Integrations/Elementor/LanguageSwitcherWidget.php
+msgid "Border color"
+msgstr ""
+
+#: includes/Integrations/Elementor/LanguageSwitcherWidget.php
+msgid "Dropdown background"
+msgstr ""
+
+#: includes/Integrations/Elementor/LanguageSwitcherWidget.php
+msgid "Spacing"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php
+msgid "Your theme is a block theme, so it has no Appearance → Menus screen and the menu integration does not apply. Add the \"Language Switcher\" block in Appearance → Editor → Patterns → Header instead: on its own, or inside the Navigation block, where the languages look like the theme's menu items (a list or a submenu)."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php
+msgid "In Elementor, use the \"Language Switcher\" widget — also in a header built with the Theme Builder. Its look is set in the widget's Style tab."
+msgstr ""
+
+#. translators: %s: SEO plugin name
+#: includes/InPlace/SeoTexts.php
+msgid "SEO title (%s)"
+msgstr ""
+
+#. translators: %s: SEO plugin name
+#: includes/InPlace/SeoTexts.php
+msgid "Meta description (%s)"
+msgstr ""
+
+#: includes/Integrations/Forms/WpformsIntegration.php includes/Integrations/Forms/WpformsBulkSource.php
+msgid "WPForms"
+msgstr ""
+
+#: includes/Integrations/Forms/WpformsBulkSource.php
+msgid "Untranslated form texts"
+msgstr ""
+
+#: includes/Integrations/Forms/WpformsIntegration.php
+msgid "Form labels, placeholders, choices, buttons, confirmation messages, and notification emails are translated on the Strings screen and shown in the visitor’s language. The form, its settings, and its entries stay shared by all languages."
+msgstr ""
+
+#: includes/Integrations/Seo/AioseoIntegration.php includes/Integrations/Seo/AioseoFieldProvider.php
+msgid "All in One SEO"
+msgstr ""
+
+#: includes/Integrations/Seo/AioseoFieldProvider.php
+msgid "Article section"
+msgstr ""
+
+#: includes/Integrations/Seo/AioseoIntegration.php
+msgid "Translates the SEO title, meta description, and Open Graph/Twitter text saved by All in One SEO, and copies its robots, schema, and social image settings to new translations."
+msgstr ""
+
+#: includes/Integrations/WpmlConfig/WpmlConfigFieldProvider.php
+msgid "Custom fields (wpml-config.xml)"
+msgstr ""
+
+#. translators: %s: custom field (post meta) key
+#: includes/Integrations/WpmlConfig/WpmlConfigFieldProvider.php
+msgid "Custom field: %s"
+msgstr ""
+
+#: includes/Integrations/WpmlConfig/WpmlConfigIntegration.php
+msgid "wpml-config.xml files"
+msgstr ""
+
+#: includes/Integrations/WpmlConfig/WpmlConfigIntegration.php
+msgid "Reads the translation settings that themes and plugins ship in wpml-config.xml: custom fields, option texts, block attributes, and Elementor widgets."
+msgstr ""
+
+#. translators: %s: comma-separated list of plugin or theme folders
+#: includes/Integrations/WpmlConfig/WpmlConfigIntegration.php
+msgid "Found in: %s."
+msgstr ""
+
+#: includes/Integrations/WpmlConfig/WpmlConfigIntegration.php
+msgid "Empty custom fields in existing translations"
+msgstr ""
+
+#: includes/Integrations/Acf/AcfFieldProvider.php
+msgid "number of rows"
+msgstr ""
+
+#: includes/Integrations/Acf/AcfValuePreview.php
+msgid "No"
+msgstr ""
+
+#: includes/Integrations/Acf/AcfValuePreview.php
+msgid "empty"
+msgstr ""
+
+#: includes/Admin/ChangesDiffRenderer.php
+msgid "Copied from the original, without translation."
+msgstr ""

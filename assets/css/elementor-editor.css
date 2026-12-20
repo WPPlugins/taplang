@@ -1,0 +1,143 @@
+/*
+ * Panel „Zmiany w oryginale” w edytorze Elementora.
+ *
+ * Modal i lista zmian mają style w admin.css; tu tylko to, czego edytor Elementora
+ * nie ładuje (diff z wp-admin/css/revisions.css) i dopasowanie do jego wyglądu.
+ */
+
+.taplang-elementor-changes .taplang-modal {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+	font-size: 13px;
+	line-height: 1.4;
+	color: #1d2327;
+}
+
+/* W panelu WP robi to common.css; tu `.wp-core-ui .button` (buttons.css) nadpisałby
+   atrybut `hidden` i np. „Ponów pozostałe” byłby widoczny od razu. */
+.taplang-elementor-changes [hidden] {
+	display: none !important;
+}
+
+.taplang-elementor-changes .taplang-modal h2 {
+	margin: 0;
+	font-size: 1.3em;
+	font-weight: 600;
+}
+
+.taplang-elementor-changes .taplang-modal p {
+	margin: 0 0 1em;
+}
+
+.taplang-elementor-changes .taplang-modal input[type="checkbox"] {
+	margin: 0 6px 0 0;
+	vertical-align: middle;
+}
+
+/* ---------- Diff (kopia reguł z wp-admin/css/revisions.css) ---------- */
+
+.taplang-elementor-changes table.diff {
+	table-layout: fixed;
+	width: 100%;
+	white-space: pre-wrap;
+	border-collapse: collapse;
+}
+
+.taplang-elementor-changes table.diff col.content {
+	width: auto;
+}
+
+.taplang-elementor-changes table.diff col.ltype {
+	width: 30px;
+}
+
+.taplang-elementor-changes table.diff td,
+.taplang-elementor-changes table.diff th {
+	font-family: Consolas, Monaco, monospace;
+	font-size: 13px;
+	line-height: 1.5;
+	padding: 0.5em 0.5em 0.5em 2em;
+	vertical-align: top;
+	word-wrap: break-word;
+}
+
+.taplang-elementor-changes table.diff .diff-deletedline del,
+.taplang-elementor-changes table.diff .diff-addedline ins {
+	text-decoration: none;
+}
+
+.taplang-elementor-changes table.diff .diff-deletedline {
+	position: relative;
+	background-color: #fcf0f1;
+}
+
+.taplang-elementor-changes table.diff .diff-deletedline del {
+	background-color: #ffabaf;
+}
+
+.taplang-elementor-changes table.diff .diff-addedline {
+	position: relative;
+	background-color: #edfaef;
+}
+
+.taplang-elementor-changes table.diff .diff-addedline ins {
+	background-color: #68de7c;
+}
+
+.taplang-elementor-changes table.diff .diff-deletedline .dashicons,
+.taplang-elementor-changes table.diff .diff-addedline .dashicons {
+	position: absolute;
+	top: 0.75em;
+	left: 0.5em;
+	width: 1em;
+	height: 1em;
+	font-size: 1em;
+	line-height: 1;
+}
+
+/* ---------- Sekcja „TapLang” w Ustawieniach strony ---------- */
+
+.taplang-el-summary p {
+	margin: 0 0 10px;
+	line-height: 1.5;
+}
+
+.taplang-el-summary .taplang-el-open-changes {
+	margin-bottom: 12px;
+}
+
+.taplang-el-summary__source {
+	font-size: 11px;
+	opacity: 0.8;
+}
+
+/* ---------- Stały przycisk „Zmiany w oryginale (N)” w rogu podglądu ---------- */
+
+.taplang-el-badge {
+	position: fixed;
+	right: 24px;
+	bottom: 24px;
+	z-index: 9998;
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 10px 16px;
+	border: 0;
+	border-radius: 20px;
+	background: #996800;
+	color: #fff;
+	font: 600 13px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+	cursor: pointer;
+}
+
+.taplang-el-badge:hover,
+.taplang-el-badge:focus-visible {
+	background: #7a5300;
+	outline: none;
+}
+
+.taplang-el-badge .dashicons {
+	font-size: 18px;
+	width: 18px;
+	height: 18px;
+}

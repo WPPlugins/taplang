@@ -1,0 +1,796 @@
+/* TapLang Admin Styles */
+
+/* Przycisk tłumaczenia pola ACF */
+.taplang-acf-translate {
+	display: inline-flex !important;
+	align-items: center;
+	gap: 3px;
+	line-height: 1.4 !important;
+	height: auto !important;
+	padding: 2px 8px !important;
+}
+
+.taplang-acf-translate:disabled {
+	cursor: default;
+	opacity: 0.7;
+}
+
+/* --- Metabox --- */
+.taplang-metabox__list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.taplang-metabox__item {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 6px 0;
+	border-bottom: 1px solid #f0f0f1;
+	gap: 6px;
+}
+
+.taplang-metabox__item:last-child {
+	border-bottom: none;
+}
+
+.taplang-metabox__lang-name {
+	flex: 1;
+	font-size: 13px;
+}
+
+.taplang-metabox__lang-name code {
+	font-size: 10px;
+	background: #f0f0f1;
+	padding: 1px 4px;
+	border-radius: 2px;
+	margin-left: 4px;
+}
+
+.taplang-metabox__status {
+	font-size: 11px;
+	padding: 1px 6px;
+	border-radius: 10px;
+}
+
+.taplang-metabox__status--current { background: #e8f0fe; color: #1a73e8; }
+.taplang-metabox__status--draft { background: #f0f0f1; color: #646970; }
+.taplang-metabox__status--translated { background: #edfaef; color: #00a32a; }
+.taplang-metabox__status--needs_update { background: #fcf9e8; color: #996800; }
+
+.taplang-metabox__current-lang {
+	margin-top: 12px;
+	padding-top: 10px;
+	border-top: 1px solid #f0f0f1;
+}
+
+.taplang-metabox__current-lang label {
+	display: block;
+	margin-bottom: 4px;
+}
+
+/* --- Settings Page --- */
+.taplang-settings h2 {
+	border-bottom: 1px solid #dcdcde;
+	padding-bottom: 8px;
+	margin-top: 30px;
+}
+
+.taplang-languages-list table {
+	margin-bottom: 16px;
+}
+
+/* --- Admin Bar Switcher --- */
+#wpadminbar .taplang-current-lang > a {
+	font-weight: bold;
+}
+
+/* --- Changes metabox --- */
+.taplang-changes__list {
+	margin: 0 0 12px;
+	padding: 0;
+	list-style: none;
+}
+
+.taplang-changes__item {
+	padding: 10px 0;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.taplang-changes__item:last-child {
+	border-bottom: none;
+}
+
+.taplang-changes__diff {
+	margin: 6px 0;
+	max-width: 100%;
+	overflow-x: auto;
+}
+
+.taplang-changes__diff table.diff {
+	width: 100%;
+}
+
+.taplang-changes__copy {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+.taplang-changes__copy-value {
+	max-width: 45%;
+	overflow-wrap: anywhere;
+}
+
+.taplang-changes__copy-value img {
+	width: auto;
+	max-width: 100%;
+	height: 80px;
+	object-fit: contain;
+}
+
+.taplang-changes__empty {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+/* Blok zmian mieszka w wąskim metaboksie bocznym — przycisk na całą szerokość,
+   opis pod spodem. */
+.taplang-metabox .taplang-changes {
+	margin-top: 10px;
+	padding-top: 10px;
+	border-top: 1px solid #f0f0f1;
+}
+
+.taplang-changes__summary {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex-wrap: wrap;
+	margin: 0;
+}
+
+.taplang-metabox .taplang-changes__summary .taplang-changes-open {
+	width: 100%;
+	justify-content: center;
+}
+
+.taplang-changes__summary .dashicons {
+	margin-right: 4px;
+	vertical-align: text-bottom;
+}
+
+.taplang-changes__template-warning {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+	margin: 0 0 12px;
+	padding: 8px 12px;
+	background: #fcf0e4;
+	border-left: 4px solid #dba617;
+}
+
+.taplang-changes__label {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.taplang-changes__status {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+}
+
+.taplang-changes__status--pending {
+	color: #757575;
+}
+
+.taplang-changes__status--ok {
+	color: #00a32a;
+}
+
+.taplang-changes__status--error {
+	color: #d63638;
+}
+
+.taplang-progress {
+	margin-top: 12px;
+	padding-top: 12px;
+	border-top: 1px solid #dcdcde;
+}
+
+.taplang-progress__bar {
+	width: 100%;
+	height: 8px;
+}
+
+.taplang-progress__text {
+	margin: 6px 0 0;
+	font-size: 12px;
+	color: #757575;
+}
+
+.taplang-progress__result {
+	margin: 6px 0 0;
+	font-weight: 600;
+}
+
+/* --- Modal (zmiany w oryginale) --- */
+body.taplang-modal-open {
+	overflow: hidden;
+}
+
+.taplang-modal[hidden] {
+	display: none;
+}
+
+/* .button z WP ma display:inline-block, który przebija atrybut hidden
+   (np. „Ponów pozostałe” było widać od otwarcia modala). */
+.taplang-modal [hidden] {
+	display: none !important;
+}
+
+.taplang-modal {
+	position: fixed;
+	inset: 0;
+	z-index: 160000;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 24px;
+}
+
+.taplang-modal__backdrop {
+	position: absolute;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.6);
+}
+
+.taplang-modal__dialog {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	width: min(900px, 100%);
+	max-height: 100%;
+	background: #fff;
+	border-radius: 4px;
+	box-shadow: 0 6px 30px rgba(0, 0, 0, 0.3);
+}
+
+.taplang-modal__header,
+.taplang-modal__footer {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 12px 20px;
+	flex: 0 0 auto;
+}
+
+.taplang-modal__header {
+	justify-content: space-between;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.taplang-modal__header h2 {
+	margin: 0;
+	font-size: 16px;
+}
+
+.taplang-modal__close {
+	color: #646970;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.taplang-modal__body {
+	padding: 12px 20px;
+	overflow-y: auto;
+	flex: 1 1 auto;
+}
+
+.taplang-modal__footer {
+	border-top: 1px solid #dcdcde;
+}
+
+/* --- Opcje objęte tłumaczeniem (strona stringów) --- */
+.taplang-option-keys__list {
+	margin: 8px 0 12px;
+	padding: 0;
+	list-style: none;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.taplang-option-keys__list li {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin: 0;
+	padding: 3px 8px;
+	background: #f0f0f1;
+	border-radius: 3px;
+}
+
+.taplang-option-keys__remove {
+	color: #b32d2e;
+	text-decoration: none;
+	font-size: 11px;
+}
+
+.taplang-option-keys__form {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+/* --- Panel tłumaczeń menu (nav-menus.php) --- */
+.taplang-menu-panel {
+	margin: 16px 0;
+	padding: 10px 14px;
+}
+
+.taplang-menu-panel__title {
+	margin: 4px 0 8px;
+	font-size: 14px;
+}
+
+.taplang-menu-panel__list {
+	max-width: 520px;
+}
+
+.taplang-menu-panel__actions {
+	display: flex;
+	gap: 4px;
+}
+
+.taplang-menu-panel__lang select {
+	margin: 0 6px;
+}
+
+/* Przyciski z ikoną tłumaczenia w panelu i przy pozycjach menu */
+.taplang-menu-panel .button .dashicons,
+.field-taplang .button .dashicons,
+.taplang-term-row .button .dashicons {
+	font-size: 14px;
+	width: 14px;
+	height: 14px;
+	vertical-align: text-bottom;
+	margin-right: 2px;
+}
+
+.field-taplang {
+	margin-top: 8px;
+}
+
+/* --- Bulk translate page --- */
+.taplang-bulk .form-table th {
+	width: 180px;
+}
+
+/* --- Przegląd statusu tłumaczeń (strona „Przegląd” i widżet w Kokpicie) --- */
+.taplang-overview h2 {
+	margin-top: 28px;
+}
+
+.taplang-overview__tiles {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+	gap: 12px;
+	max-width: 1100px;
+	margin: 16px 0 8px;
+}
+
+.taplang-overview__tile {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	padding: 14px 16px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-left: 4px solid #8c8f94;
+	color: #1d2327;
+	text-decoration: none;
+}
+
+.taplang-overview__tile:hover,
+.taplang-overview__tile:focus {
+	border-color: #2271b1;
+	color: #1d2327;
+}
+
+.taplang-overview__tile-label {
+	font-size: 13px;
+	color: #50575e;
+}
+
+.taplang-overview__tile-value {
+	font-size: 28px;
+	font-weight: 600;
+	line-height: 1.2;
+}
+
+.taplang-overview__tile-value small {
+	font-size: 16px;
+	font-weight: 400;
+	color: #50575e;
+}
+
+.taplang-overview__tile-note {
+	font-size: 12px;
+	color: #50575e;
+}
+
+.taplang-overview__tile--done { border-left-color: #00a32a; }
+.taplang-overview__tile--translate { border-left-color: #8c8f94; }
+.taplang-overview__tile--outdated { border-left-color: #dba617; }
+.taplang-overview__tile--unpublished { border-left-color: #2271b1; }
+
+.taplang-overview__tile--zero .taplang-overview__tile-value {
+	color: #8c8f94;
+}
+
+.taplang-overview__scroll {
+	max-width: 1100px;
+	overflow-x: auto;
+}
+
+.taplang-overview__col-progress {
+	width: 35%;
+}
+
+.taplang-overview__col-num {
+	width: 120px;
+	text-align: right;
+}
+
+.taplang-overview__muted {
+	color: #646970;
+}
+
+.taplang-overview__filters {
+	clear: both;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	padding: 8px 0;
+}
+
+.taplang-progress-row {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.taplang-stackbar {
+	display: flex;
+	flex: 1;
+	min-width: 100px;
+	height: 10px;
+	overflow: hidden;
+	background: #dcdcde;
+	border-radius: 5px;
+}
+
+.taplang-stackbar__seg {
+	display: block;
+	height: 100%;
+}
+
+.taplang-stackbar__seg--done { background: #00a32a; }
+.taplang-stackbar__seg--unpublished { background: #72aee6; }
+.taplang-stackbar__seg--outdated { background: #dba617; }
+.taplang-stackbar__seg--translate { background: #dcdcde; }
+
+.taplang-stackbar__label {
+	min-width: 90px;
+	font-size: 12px;
+	color: #50575e;
+	white-space: nowrap;
+}
+
+.taplang-state-pill {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 10px;
+	font-size: 12px;
+	white-space: nowrap;
+}
+
+.taplang-state-pill--missing { background: #f0f0f1; color: #50575e; }
+.taplang-state-pill--untranslated { background: #f6f7f7; color: #50575e; border: 1px dashed #8c8f94; }
+.taplang-state-pill--outdated { background: #fcf9e8; color: #8a5d00; }
+.taplang-state-pill--unpublished { background: #e8f0fe; color: #135e96; }
+.taplang-state-pill--done { background: #edfaef; color: #007017; }
+
+.taplang-dashboard-widget .taplang-overview__tiles {
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 8px;
+	margin: 0 0 12px;
+}
+
+.taplang-dashboard-widget .taplang-overview__tile {
+	padding: 8px 10px;
+}
+
+.taplang-dashboard-widget .taplang-overview__tile-value {
+	font-size: 20px;
+}
+
+.taplang-dashboard-widget__langs {
+	margin: 0 0 4px;
+}
+
+.taplang-dashboard-widget__lang {
+	display: grid;
+	grid-template-columns: minmax(90px, 32%) 1fr;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 6px;
+}
+
+.taplang-dashboard-widget h3 {
+	margin: 12px 0 6px;
+	font-weight: 600;
+}
+
+.taplang-dashboard-widget__recent li {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 2px 8px;
+}
+
+.taplang-dashboard-widget__footer {
+	margin: 12px -12px -12px;
+	padding: 10px 12px;
+	border-top: 1px solid #f0f0f1;
+}
+
+/* ---------- Tłumaczenia w miejscu (produkty, kategorie produktów) ---------- */
+
+.taplang-inplace {
+	position: relative;
+	overflow: hidden;
+}
+
+.taplang-inplace__tabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	margin: 0 0 12px;
+	border-bottom: 1px solid #c3c4c7;
+}
+
+.taplang-inplace__tab {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin: 0 0 -1px;
+	padding: 6px 12px;
+	border: 1px solid #c3c4c7;
+	border-radius: 3px 3px 0 0;
+	background: #f6f7f7;
+	color: #50575e;
+	cursor: pointer;
+	font-size: 13px;
+}
+
+.taplang-inplace__tab:focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: 1px;
+}
+
+.taplang-inplace__tab.is-active {
+	border-bottom-color: #fff;
+	background: #fff;
+	color: #1d2327;
+	font-weight: 600;
+}
+
+/* Poza ekranem, nie display:none — TinyMCE w ukrytym kontenerze dostaje zerową wysokość. */
+.taplang-inplace__panel {
+	position: absolute;
+	top: 0;
+	left: -10000px;
+	width: 100%;
+	visibility: hidden;
+}
+
+.taplang-inplace__panel.is-active {
+	position: static;
+	visibility: visible;
+}
+
+.taplang-inplace__toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 12px;
+}
+
+.taplang-inplace__toolbar .description {
+	flex: 1 1 240px;
+}
+
+.taplang-inplace__actions:empty {
+	display: none;
+}
+
+.taplang-inplace__outdated {
+	margin: 0 0 12px;
+	padding: 8px 12px;
+	border-left: 4px solid #dba617;
+	background: #fcf9e8;
+}
+
+.taplang-inplace__field {
+	margin: 0 0 16px;
+}
+
+.taplang-inplace__label {
+	display: block;
+	margin-bottom: 4px;
+	font-weight: 600;
+}
+
+.taplang-inplace__source {
+	margin-top: 6px;
+	color: #50575e;
+}
+
+.taplang-inplace__source summary {
+	cursor: pointer;
+}
+
+.taplang-inplace__source-body {
+	max-height: 200px;
+	overflow: auto;
+	margin-top: 4px;
+	padding: 8px 12px;
+	border: 1px solid #dcdcde;
+	background: #f6f7f7;
+}
+
+/* Statusy tłumaczenia — wspólne dla zakładek „w miejscu” i kolumny „Tłumaczenia” */
+.taplang-status {
+	display: inline-block;
+	padding: 1px 6px;
+	border: 1px solid transparent;
+	border-radius: 9px;
+	background: #dcdcde;
+	color: #1d2327;
+	font-size: 11px;
+	font-weight: 400;
+	line-height: 1.6;
+}
+
+.taplang-status--current {
+	background: #d1e7dd;
+	color: #0a3622;
+}
+
+.taplang-status--outdated {
+	background: #fcf0c3;
+	color: #614a00;
+}
+
+.taplang-status--partial {
+	background: #e5eef8;
+	color: #0a3a66;
+}
+
+.taplang-status--source {
+	background: #fff;
+	border-color: #2271b1;
+	color: #2271b1;
+}
+
+/* Listy WooCommerce mają stałe szerokości kolumn — bez własnej nasza dostawała resztki
+   miejsca (nagłówek łamany litera po literze, plakietki na kolumnie SKU). */
+.wp-list-table .column-taplang_inplace,
+.wp-list-table .column-taplang_translations {
+	width: 12em;
+}
+
+.taplang-badges {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 2px;
+}
+
+.taplang-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 3px;
+	margin: 0 2px 2px 0;
+	white-space: nowrap;
+	text-decoration: none;
+}
+
+button.taplang-badge {
+	font-family: inherit;
+	cursor: pointer;
+}
+
+a.taplang-badge:hover,
+button.taplang-badge:hover {
+	filter: brightness(0.94);
+}
+
+.taplang-badge:focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: 1px;
+}
+
+.taplang-badge img {
+	width: 16px;
+	height: auto;
+	margin-right: 0 !important;
+}
+
+.taplang-badge:disabled {
+	opacity: 0.6;
+	cursor: default;
+}
+
+/* Język wiersza, w którym jesteśmy — pełne niebieskie wypełnienie, jak oryginał na własnym wierszu. */
+.taplang-badge.is-self {
+	background: #2271b1;
+	border-color: #2271b1;
+	color: #fff;
+	font-weight: 600;
+}
+
+/* Stan tłumaczenia z tego wiersza — kropka, bo kolor tła zajęło wyróżnienie. */
+.taplang-badge.is-self.taplang-status--outdated::after,
+.taplang-badge.is-self.taplang-status--partial::after {
+	content: "";
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	background: #f0c33c;
+}
+
+.taplang-badge.is-self.taplang-status--partial::after {
+	background: #c5d9ed;
+}
+
+/* Tłumaczenie istnieje, ale nie jest opublikowane. */
+.taplang-badge.is-draft {
+	border-style: dashed;
+	border-color: currentColor;
+}
+
+.taplang-badge.is-self.is-draft {
+	border-color: #2271b1;
+	outline: 1px dashed #2271b1;
+	outline-offset: 1px;
+}
+
+.taplang-inplace-term td > .taplang-inplace {
+	max-width: 95%;
+}
+
+.taplang-inplace-term .taplang-inplace__field input[type="text"],
+.taplang-inplace-term .taplang-inplace__field textarea {
+	width: 100%;
+}
+
+/* Modal „Utwórz tłumaczenie” */
+.taplang-create-modal .taplang-create-modal__translate:not([hidden]) {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.wp-core-ui .taplang-create-modal .taplang-create-modal__translate .dashicons {
+	line-height: 1;
+}

@@ -1,0 +1,87 @@
+.taplang-switcher {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.taplang-switcher__item {
+	display: flex;
+	align-items: center;
+}
+
+.taplang-switcher__link,
+.taplang-switcher__link--no-translation {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	text-decoration: none;
+	padding: 2px 8px;
+	border-radius: 4px;
+	border: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.taplang-switcher__item--current .taplang-switcher__link,
+.taplang-switcher__item--current .taplang-switcher__link--no-translation {
+	font-weight: 600;
+	border-color: currentColor;
+}
+
+.taplang-switcher__link--no-translation {
+	opacity: 0.5;
+	cursor: default;
+}
+
+.taplang-switcher__code {
+	text-transform: uppercase;
+	font-size: 0.85em;
+}
+
+/* Wymiary i vertical-align są też inline na <img> — w trybie „Dopasuj do motywu"
+   ten arkusz w ogóle się nie ładuje, a flaga i tak musi wyglądać poprawnie. */
+.taplang-switcher__flag {
+	flex-shrink: 0;
+	border-radius: 2px;
+	box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08);
+}
+
+.taplang-switcher--dropdown {
+	position: relative;
+	display: block;
+}
+
+.taplang-switcher--dropdown .taplang-switcher__item--current {
+	position: relative;
+}
+
+.taplang-switcher--dropdown .sub-menu {
+	display: none;
+	position: absolute;
+	top: 100%;
+	left: 0;
+	z-index: 100;
+	flex-direction: column;
+	gap: 0;
+	margin: 4px 0 0;
+	padding: 4px;
+	min-width: 100%;
+	background: #fff;
+	border: 1px solid rgba(0, 0, 0, 0.15);
+	border-radius: 4px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.taplang-switcher--dropdown .taplang-switcher__item--current:hover > .sub-menu,
+.taplang-switcher--dropdown .taplang-switcher__item--current:focus-within > .sub-menu {
+	display: flex;
+}
+
+.taplang-switcher--dropdown .sub-menu .taplang-switcher__link,
+.taplang-switcher--dropdown .sub-menu .taplang-switcher__link--no-translation {
+	border: none;
+	padding: 4px 8px;
+	white-space: nowrap;
+}

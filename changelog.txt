@@ -1,0 +1,252 @@
+TapLang - changelog of versions 1.8.2 and older
+Newer versions are described in readme.txt.
+
+= 1.8.2 =
+* Security: translating into a post, retranslating an Elementor widget and showing the changes in the original require read access to the original post – also when the original comes from the translation's own data
+* Change: translations are delivered by translate.wordpress.org; the plugin no longer bundles translation files or loads them itself
+* Change: the "TapLang interface language" setting was removed – the plugin's admin screens follow the language of the user's WordPress profile
+* Security: language logo IDs are sanitized when the form is read
+
+= 1.8.1 =
+* Security: REST endpoints check the specific post in their permission callback; creating a translation also requires permission to create content of that type
+* Security: translating into a post requires read access to the source post
+* Security: the same checks for the admin actions, the bulk action and term translations (each taxonomy's own capability)
+* Security: HTML output (flags, language switcher, list badges, change diff, pagination) is escaped with `wp_kses()` / `wp_kses_post()`
+* Fix: the setup wizard did not always open after activation on a fresh WordPress install
+* Fix: deleting a post left its translation sync data in the database
+* Plugin Check reports no errors or warnings
+
+= 1.8.0 =
+* Change: new plugin name and slug – TapLang
+* Feature: all front-end queries show the current language – Query Loop, Latest Posts, theme widgets and category lists, not only the main query
+* Feature: WooCommerce orders keep the customer's language – customer emails (also those sent from the admin), item names, payment and shipping texts and other texts from WooCommerce settings
+* Feature: front-end search finds products by their translated name and description
+* Feature: SEO title and description per language for products (Yoast SEO, Rank Math, All in One SEO)
+* Feature: WPForms – one form for all languages, with translated labels, buttons, confirmations and notification emails
+* Feature: All in One SEO – titles, descriptions and social data of translations
+* Feature: `wpml-config.xml` support – custom fields, options, block attributes and widgets described by other plugins and themes
+* Fix: the posts page ("Blog") showed posts from all languages; a translated posts page was empty; its language switcher and hreflang links led to the home page
+* Fix: the template functions listed in this readme (such as `taplang_get_current_language()`) did not exist globally
+* Fix: a formatted paragraph or table repeated the whole translation in each fragment
+* Fix: brackets and quotes around a MyMemory translation memory match, added by other users, are removed
+* Fix: uninstalling with "remove data" left the order language and some transients behind
+
+= 1.7.0 =
+* Feature: Elementor pages are translated — widget texts of free Elementor (headings, text editor, buttons, tabs, accordions, icon lists and more; Pro and third-party widgets via `taplang_elementor_widget_fields`), a "Changes in the original" panel inside the Elementor editor and "Translate from original" for a single widget
+* Feature: WooCommerce translated in place — one product for all languages (shared price, stock, SKU, variations), name, descriptions, purchase note and slug per language in tabs under the product description, translated categories, tags, brands, attribute values and attribute names; shop, cart, checkout and account pages per language
+* Feature: bulk translation of integrations — WooCommerce products and terms (also as bulk actions in their lists), attribute names, empty Yoast SEO / Rank Math meta, theme strings and URL bases; only missing translations are filled in
+* Feature: translated URL bases for post types and taxonomies (e.g. `/product/`) on Settings → Permalinks, with redirects from other languages' bases and a table in the Overview
+* Feature: language switcher blocks for block themes (standalone and inside the Navigation block) and an Elementor widget
+* Feature: one "Create translation" dialog for every create button — create and translate with a progress bar, or create a copy for manual translation (replaces the "Auto-translate" setting)
+* Change: one "Translations" column for posts, terms and products, right after the title
+* Change: requires PHP 8.1 (the code already used readonly properties and failed on PHP 8.0)
+* Fix: cloning an Elementor page broke it (lost backslashes in `_elementor_data`, double-serialized page settings, copied CSS cache); "Translate entire page" repairs pages cloned by earlier versions
+* Fix: deleting an autosave or revision unlinked the translation from its original
+* Fix: subdirectory installs (`example.com/shop/`) put the language prefix before the install path
+* Fix: front-end AJAX and REST requests (e.g. WooCommerce Store API) always ran in the default language
+* Fix: deleting a category or tag left its translation relation behind
+* Fix: the setup wizard redirect after activation never worked; a missing notice when trying to remove the default language; several admin texts shown in the wrong language
+
+= 1.6.0 =
+* Feature: new "Overview" page — now the first item of the TapLang menu — shows the translation status of all enabled content types at a glance: fully translated content, what is left to translate (missing translations and untranslated copies), what is waiting to be published, and which translations are outdated because the original changed (with the number of changed fields and when). A per-language progress table and a filterable, paginated list link straight to the translation editor or create a missing translation in one click
+* Feature: "TapLang – Translation status" widget on the WordPress Dashboard (administrators only) with the same counters, per-language progress and the most recently changed originals
+* Change: Settings moved to their own submenu page (`admin.php?page=taplang-settings`); the top-level TapLang menu now opens the Overview
+* Fix: a translation marked "needs update" never returned to "translated" on its own when the original was edited back to its previous content — the Overview now corrects such stale statuses when it finds no differences
+* Fix: deactivating the plugin no longer leaves its language-prefixed rewrite rules behind in the `rewrite_rules` option
+* Fix: with "Data on uninstall" enabled, uninstalling now also removes the plugin's transients, term language meta, the language switcher posts and two leftover options, and always unschedules the queue cron job
+
+= 1.5.7 =
+* Fix: WordPress.org Plugin Review findings — removed the undocumented flagcdn.com fallback for flags without a bundled local SVG, restricted `wp_options` keys the string-translation feature will send to the translation API (blocked short wildcard patterns and secret-looking option names), tightened REST API permissions on `/relations/<id>` (was checking a generic `edit_posts` capability instead of access to the specific post) and on `/languages` (no longer lists non-public languages to logged-out visitors), fixed a double `wp_unslash()` that could drop backslashes from saved string translations, and moved `load_plugin_textdomain()` from `plugins_loaded` to `init` to avoid a "doing it wrong" notice on WordPress 6.7+
+* Docs: readme.txt fully translated to English (was partly Polish) and a new "External services" section documents the plugin's only third-party call (MyMemory automatic translation) — what is sent, when, and links to its terms/privacy policy
+
+= 1.5.6 =
+* Feature: uninstalling the plugin no longer deletes your settings and languages by default — a new "Data on uninstall" checkbox in Settings lets you opt in to permanently removing all TapLang data (options and database tables) when the plugin is uninstalled
+
+= 1.5.5 =
+* Fix: WordPress.org Plugin Check findings — invalid Plugin URI header, a raw table-name interpolation in a direct query during DB upgrade (`Activator::backfill_queue_object_id()`), a missing nonce check on the onboarding wizard's "Back" link, and several missing `wp_unslash()`/`absint()` calls on request input across the admin AJAX handlers
+
+= 1.5.4 =
+* Fix: "Translate entire page" could leave ACF repeater fields only partially translated — some rows/sub-fields stayed in the original language. The feature splits translatable fields into sequential batches sent as separate REST requests, and sub-fields of the same repeater could land in different batches; `AcfFieldWalker::apply()` rebuilt the whole field's value from a fresh, untranslated copy of the source post on every request, so each batch overwrote the translations saved by the previous one. It now bases the rebuild on the target post's current (already partially translated) value, falling back to the source only on the very first save
+
+= 1.5.3 =
+* Fix: the 1.5.2 fix for the front-page Reading-settings reset was incomplete — it only handled permanent deletion (`before_delete_post`), and even there ran too late because WordPress core registers its own front-page cleanup on that same hook before any plugin loads. The everyday "Delete" action in wp-admin moves a post to Trash first (`wp_trash_post`), which wasn't covered at all. The filter cleanup now runs at priority 1 on both `wp_trash_post` and `before_delete_post`, ahead of core's check either way
+
+= 1.5.2 =
+* Fix: deleting a translation of the static front page could silently reset the site's Reading settings (homepage switched to "your latest posts") — `FrontPageContext`'s temporary `page_on_front` override, meant to make the editor/frontend recognize the translation as the front page, was fooling WordPress core's own front-page cleanup check in `wp_delete_post()` into treating the deleted translation as the site's configured front page
+
+= 1.5.0 =
+* Feature: bulk translation now covers taxonomies (categories, tags, custom taxonomies) and navigation menus, not just posts — the queue table gained an `object_type`/`object_id` pair (DB schema v4) so a single job can point at a post, a term, or a menu
+* Feature: automatic guest language detection based on the `Accept-Language` header, with a 302 redirect and a remembered choice in a cookie — opt-in, off by default, skips logged-in editors/admins, bots, and feeds
+* Feature: the admin bar item is now labeled "TapLang" (was "All languages") and its dropdown shows the active translation provider and today's API usage above the language list
+* Feature: the plugin's own admin UI can now be switched between Polish and English independently of the site's WordPress locale, via a new "Admin panel language" setting
+* Fix: the plugin never called `load_plugin_textdomain()`, so its `.mo` translation files were never loaded regardless of site locale
+* i18n: all `__()`/`_e()` source strings were rewritten from Polish to English (the WordPress convention for msgid) with a bundled `pl_PL` translation, so the plugin's UI text is now translatable like any other WordPress plugin
+
+= 1.4.2 =
+* Fix: saving a post from the block editor could silently overwrite an existing translation's language with the site's default language, turning it into a second copy of the default-language post — caused by a legacy meta box resubmitting a stale/default-fallback language value on every Gutenberg save
+* Fix: the "Changes in original" modal in the classic meta box couldn't be closed — a CSS rule overrode the `hidden` attribute
+* Fix: the "Create" button in the Gutenberg translations panel silently did nothing — it sent a JSON body to an endpoint that only reads form-encoded POST data; also hardened server-side so cloning always starts from the original post, not from whichever translation triggered it
+* Fix: the Gutenberg panel used the generic "plugin" icon instead of a translation icon
+* Fix: the translation progress bar in the changes modal didn't move for small field counts, because the whole batch fit in a single request
+* Feature: "Translate entire page" now opens a confirmation modal (field count, overwrite warning, progress bar) instead of translating immediately on click — in both the Gutenberg panel and the classic meta box
+* Fix: "Translate selection" in the Gutenberg block toolbar was buried in the alphabetically-sorted "More" dropdown instead of showing next to Bold/Italic/Link
+
+= 1.4.1 =
+* Fix: Plugin Check — unprepared SQL identifiers in the custom-table queries (`%i` placeholders, requires WP 6.2+), missing direct-access guards, missing `wp_unslash()` before sanitized input, missing translator comments, un-prefixed template variables, `readme.txt` targeting an unreleased WordPress version, and a shipped `vendor/` folder with no `composer.json`
+
+= 1.4.0 =
+* Feature: string translation for text baked into the theme/plugins (buttons, labels, footer, site title) that never lived in the database and stayed in the default language even on translated pages — strings are swapped on the front end via gettext filters (like Polylang), so it works immediately with no `.mo` file generation or write access to `wp-content/languages`. Three sources feed one registry: a static theme scan, optional runtime detection (off by default), and `taplang_register_string()` for theme developers. A gettext-filter map is loaded once per request and skipped entirely for the default language or an empty map, keeping the default-language front end at zero extra queries. Placeholders (`%s`, `%1$05d`, `{name}`) and HTML tags are protected — a translation that loses one is rejected instead of saved.
+
+= 1.3.7 =
+* Fix: ACF translation silently skipped every nested field (repeater, group, flexible content, clone) — only top-level fields were ever translated
+* Fix: long textarea/wysiwyg fields silently disappeared when translating (MyMemory's ~500 character request limit) — long text is now split into chunks and translated in parts; any field that still fails is now reported instead of vanishing
+* Fix: `/en/` (the bare language prefix) opened the blog listing instead of the translated homepage
+* Fix: the language switcher was a dead link on `/en/` and offered no link at all on archives/search results
+* Fix: `/en/` redirected back to the plain `/` homepage, losing the language prefix
+* Change: the switcher now links directly to the homepage instead of via an extra redirect
+
+= 1.3.6 =
+* Fix: the navigation menu did not change when switching language — per-language locations were seeded with the default language's menu id (which also blocked the relation-based fallback), and they were never registered at all for themes that call register_nav_menus() on `init`
+* Fix: taxonomy terms now translate their slug too, so a translated category lives at /en/blog/knowledge/ instead of /en/blog/wiedza-en/
+* Fix: the `[XX]` language placeholder could survive in a cloned term's name and end up being sent to the translation API; the restore is now verified and any trailing language marker is stripped
+* Fix: cloning a term from the list stayed stuck on "Cloning…" — the list now reloads after a successful clone or translation
+* Change: the machine-translation icon in the "Translations" column is always attached to the additional language, never to the default one
+
+= 1.3.5 =
+* Fix: the language switcher's dropdown submenu inside a navigation menu now looks like the theme's other dropdowns — it goes through the theme's actual nav walker (via a `wp_nav_menu_objects` filter that injects real child menu items) instead of the plugin outputting its own replacement markup, so it automatically gets the theme's has-children class, aria attributes, and dropdown CSS
+* Change: the "Switcher style" setting (theme/plugin CSS) now only affects the `[taplang_switcher]` shortcode — the switcher embedded in a navigation menu always follows the theme's own dropdown styling
+
+= 1.3.4 =
+* Feature: the `style="dropdown"` attribute of `[taplang_switcher]` now actually works — the current language is shown as a trigger with a `sub-menu` dropdown of the others, using the same WordPress menu conventions as the nav-menu switcher, styled by the theme or by the plugin's own CSS depending on the "Switcher style" setting
+
+= 1.3.3 =
+* Fix: on category/tag/taxonomy archives no language in the switcher was clickable — not even the default one — because the switcher looked the queried term_id up in the post relations table; term archives now resolve through the taxonomy relations and get_term_link()
+* Fix: hreflang tags are now emitted on taxonomy archives as well (previously singular-only)
+* Fix: the switcher no longer links to translations that are not published
+* Change: the `taplang_language_switcher_html` filter receives a language => URL map as its fourth argument instead of language => post_id
+
+= 1.3.2 =
+* Feature: language switcher appearance can now inherit the active theme's look — a new "Switcher style" setting offers "Match theme" (default, no plugin CSS, standard WordPress `menu`/`sub-menu`/`current-menu-item` classes) or "Plugin default style" (bundled CSS)
+* Change: the switcher embedded in a navigation menu now renders as the current-language label plus a `sub-menu` dropdown instead of a nested list, so it behaves like a native theme dropdown
+
+= 1.3.1 =
+* Fix: machine translation of a term overwrote the default-language original instead of the foreign-language version — the MT button is no longer offered for the default language, and the endpoints reject the default language as a translation target
+
+= 1.3.0 =
+* Feature: navigation menu translation — clone a whole menu into a language with item labels translated and item targets remapped to the translated posts/terms, managed from Appearance → Menus
+* Feature: per-item "Translate label" button in the menu editor, filling the fields inline; batch translation of every label in a menu
+* Feature: explicit machine-translation buttons for taxonomy terms — "Create and translate" for missing translations, "Re-translate" for existing ones, independent of the global auto-translate option
+* Change: cloning a term from the list no longer reloads the page
+
+= 1.2.3 =
+* Fix: category/tag/taxonomy archive URLs never got the language prefix (no term_link filter existed), causing the language context to be lost and posts in the non-default language to silently disappear from those archive listings
+
+= 1.2.2 =
+* Fix: front page per language — a theme's front-page-only classic-editor lock (and any other page_on_front-based logic, including core is_front_page()) now correctly recognizes a translation of the site's static front page as the front page too, for the current language context
+
+= 1.2.1 =
+* Fix: updating a single field from the "Changes in original" panel wiped the sync state for every field, making the rest of the change list vanish even though it was still outdated
+* New: extended template/editor diagnostics — lists callbacks hooked on use_block_editor_for_post(_type) and a full post-meta diff between original and translation
+
+= 1.2.0 =
+* New: real taxonomy term translation (name + description via MyMemory API), with a translations column on term lists and translation fields on the term edit screen
+* New: template/editor diagnostics in the "Changes in original" metabox, with a one-click "Sync template with original" button
+* New: Settings — API usage counter and per-post-type enable/disable toggle
+
+= 1.1.2 =
+* Fix: a translation that was never synced (e.g. a freshly cloned post) was wrongly reported as "up to date" instead of "needs translation"
+
+= 1.1.1 =
+* Fix: translation edit links now always force the correct editor (Classic/Gutenberg), not just right after cloning
+* Fix: some filled ACF fields inside repeaters/groups were dropped instead of translated; added Clone field support
+* Change: "Translate this page" in Gutenberg now reloads automatically instead of requiring a manual refresh
+* Change: post list "Translations" column — removed the green/blue pill styling from the translated badge
+
+= 1.1.0 =
+* New: "Translate this page" button in the Classic Editor (previously Gutenberg-only)
+* New: Bulk translation — bulk action on the posts list, dedicated queue screen, WP-Cron processing, WP-CLI commands
+* New: Recursive ACF translation (repeater, group, flexible content) with working save
+* New: Per-field change tracking — see exactly which fields changed in the original, update only those
+* Fix: ACF field translations were never saved on the cloned post
+* Fix: "Needs update" status marked the wrong post and never cleared
+
+= 1.0.13 =
+* Fix: a translation could not be re-added after being removed from Trash — translation_exists() now verifies the post actually exists; DB relations are cleaned up on permanent deletion
+* Fix: "Translate entire page" now shows visible WP notices (success/error); fixed translation of complex Gutenberg blocks (per innerContent chunk)
+* Fix: the current language was not highlighted in the Gutenberg panel — a "▶ Now editing" badge is shown instead of an Edit button
+* Fix: menu locations when adding a language — fallback to the base menu location and immediate registration instead of waiting for after_setup_theme
+* Change: emoji flags replaced with locally bundled flag images (consistent flag set, works for every language)
+
+= 1.0.10 =
+* Fix: "Translate entire page" did not work — replaced wp.apiFetch with window.fetch and FormData
+* Fix: a new translation in the posts list required a manual refresh — added automatic reload after 800ms
+* Fix: Plugin Check — ABSPATH guards, translators comments, phpcs:ignore for DirectDatabaseQuery and PreparedSQL
+* Fix: Plugin Check — removed load_plugin_textdomain (unnecessary since WP 4.6)
+* Fix: Plugin Check — readme.txt description in English, Tested up to: 7.0
+
+= 1.0.9 =
+* Fix: "Translate title" did not work in Gutenberg — fallback to the wp.data store + dispatch editPost
+* Fix: the admin bar language switcher displayed "0" — changed to a redirect to edit.php?taplang_lang_filter
+* Feature: language filter (dropdown) on the admin posts list
+* Feature: per-language menu locations — primary-pl, primary-en etc. with automatic cloning
+* Feature: language switcher as a nav menu item (CPT taplang_switcher in nav-menus.php)
+* Feature: [taplang_switcher] shortcode section on the settings page
+
+= 1.0.8 =
+* Fix: the URL after saving a translation redirected to the original post — fix_language_route() now uses get_posts() with a meta_query filtering by _taplang_language_code
+* Fix: a deleted translation was still shown as "Edit" in the column — PostListColumns now checks get_post() and post_status !== trash
+* Fix: the "Translate title" button in the Classic Editor now works for all translations (not only those with a source_post_id)
+* Fix: the "Translate title" button in Gutenberg — new dedicated button in the TapLang panel
+* Fix: ACF icons visible for all translations (removed the source_post_id requirement)
+
+= 1.0.7 =
+* Fix: white screen on the edit page — guard on tapLangGutenberg + re-entry protection in UrlRouter::modify_permalink()
+* Fix: URL /en/features/ returned a 404 — new request filter fix_language_route() uses get_page_by_path() to find the post
+* Feature: "Translate title" button in the Classic Editor metabox (visible for translations with a source post)
+* Fix: page cloning now correctly copies _wp_page_template and classic-editor-remember via update_post_meta
+* Feature: 🌐 icon next to ACF text/textarea/wysiwyg fields — click to translate the field via the REST API
+
+= 1.0.6 =
+* Fix: saving settings triggered an options.php error — added register_setting() for the taplang_options group
+* Fix: "Translate entire page" did not swap blocks — resetEditorBlocks replaced with core/block-editor resetBlocks (WP 6.1+)
+* Fix: title and slug did not update after translation — editPost() now also passes the slug (wp.url.cleanForSlug)
+* Fix: "View post" in the editor pointed to a URL without the language prefix — removed the is_admin() guard from UrlRouter::modify_permalink()
+* Fix: the selection-translation icon moved to before the Bold icon (displayIndex: 1)
+* Deps: added wp-url as a dependency of the Gutenberg script
+
+= 1.0.5 =
+* Fix: the site's default language in Settings now shows "Site language – cannot be removed" instead of a Remove button
+* Fix: attempting to remove the default language via URL is now blocked server-side (guard in handle_remove_language)
+* Fix: the posts/pages list no longer shows a "+Create" button for the default language when the post is a translation
+* Feature: new UrlRouter class – generates translation permalinks according to the chosen structure (directory/parameter/subdomain)
+* Feature: language detection from the URL parameter (?lang=en) and subdomain (en.example.com)
+* Fix: rewrite rules are flushed automatically when the "URL type" setting changes
+
+= 1.0.4 =
+* Fix: the "+ Create" button in the Classic Editor (post.php) did not work — post-list.js was only loaded on the posts list
+* Fix: the "Language of this post" dropdown in the Classic Editor did not save its value — added a save_post handler
+* Feature: Gutenberg — "Translate entire page" button (shown when editing a translation)
+* Feature: Gutenberg — translation icon in the RichText toolbar when text is selected
+* Feature: Gutenberg — MyMemory API token counter in the TapLang panel
+
+= 1.0.3 =
+* Fix: the "Add language" form submitted to options.php — the languages section was nested inside the main settings form (invalid HTML)
+* Fix: no automatic detection of the WordPress site language — the site's default language is now added automatically on first activation
+* Fix: ZIP without a taplang/ root folder — updating via WP Admin now correctly overwrites the installed plugin
+
+= 1.0.2 =
+* Fix: "Constant already defined" warning when two versions of the plugin were active at once
+
+= 1.0.1 =
+* Fix: fatal error "Too few arguments" in the translations column on the posts/pages list
+* Fix: the "Add language" form redirected to options.php instead of saving
+
+= 1.0.0 =
+* First release
+* MyMemory API support
+* Translation memory (translation cache)
+* Onboarding wizard (3 steps)
+* Integration with Gutenberg, Classic Editor, Elementor, ACF
+* SEO hreflang tags
+* WP-CLI commands
+* Bulk translation action

@@ -1,0 +1,195 @@
+/* TapLang Onboarding Wizard */
+.taplang-onboarding {
+	max-width: 800px;
+}
+
+.taplang-wizard {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	box-shadow: 0 1px 3px rgba(0,0,0,.08);
+}
+
+.taplang-wizard__header {
+	padding: 24px 32px;
+	border-bottom: 1px solid #dcdcde;
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+.taplang-logo-text {
+	font-size: 22px;
+	letter-spacing: -0.5px;
+}
+
+.taplang-wizard__header h1 {
+	margin: 0;
+	font-size: 20px;
+	color: #1d2327;
+}
+
+/* Progress bar */
+.taplang-wizard__progress {
+	display: flex;
+	align-items: center;
+	padding: 20px 32px;
+	background: #f6f7f7;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.taplang-step {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	opacity: 0.5;
+}
+
+.taplang-step.is-active,
+.taplang-step.is-completed {
+	opacity: 1;
+}
+
+.taplang-step__number {
+	width: 28px;
+	height: 28px;
+	border-radius: 50%;
+	background: #dcdcde;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.taplang-step.is-active .taplang-step__number {
+	background: #2271b1;
+	color: #fff;
+}
+
+.taplang-step.is-completed .taplang-step__number {
+	background: #00a32a;
+	color: #fff;
+}
+
+.taplang-step__label {
+	font-size: 13px;
+	font-weight: 500;
+}
+
+.taplang-step__connector {
+	flex: 1;
+	height: 2px;
+	background: #dcdcde;
+	margin: 0 8px;
+}
+
+.taplang-step__connector.is-completed {
+	background: #00a32a;
+}
+
+/* Body */
+.taplang-wizard__body {
+	padding: 32px;
+}
+
+.taplang-wizard__step-content h2 {
+	margin-top: 0;
+	margin-bottom: 8px;
+}
+
+.taplang-field {
+	margin: 20px 0;
+}
+
+.taplang-field label {
+	display: block;
+	margin-bottom: 6px;
+}
+
+.taplang-select {
+	min-width: 280px;
+}
+
+/* Language grid */
+.taplang-languages-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+	gap: 10px;
+	margin: 16px 0;
+	max-height: 360px;
+	overflow-y: auto;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 12px;
+}
+
+.taplang-lang-card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 10px 8px;
+	border: 2px solid #dcdcde;
+	border-radius: 6px;
+	cursor: pointer;
+	transition: border-color .15s;
+	text-align: center;
+	gap: 2px;
+}
+
+.taplang-lang-card:hover {
+	border-color: #2271b1;
+}
+
+.taplang-lang-card.is-checked {
+	border-color: #2271b1;
+	background: #f0f6fc;
+}
+
+.taplang-lang-card input[type="checkbox"] {
+	display: none;
+}
+
+.taplang-lang-card__code {
+	font-size: 16px;
+	font-weight: 700;
+	color: #2271b1;
+}
+
+.taplang-lang-card__name {
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.taplang-lang-card__subname {
+	font-size: 10px;
+	color: #646970;
+}
+
+/* Notices */
+.taplang-notice {
+	padding: 10px 14px;
+	border-radius: 4px;
+	margin: 12px 0;
+}
+
+.taplang-notice--info {
+	background: #e8f0fe;
+	border-left: 4px solid #2271b1;
+}
+
+/* Radio */
+.taplang-radio {
+	display: block;
+	margin: 6px 0;
+}
+
+/* Actions */
+.taplang-wizard__actions {
+	display: flex;
+	justify-content: flex-end;
+	gap: 10px;
+	margin-top: 24px;
+	padding-top: 20px;
+	border-top: 1px solid #f0f0f1;
+}
